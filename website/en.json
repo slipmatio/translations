@@ -435,7 +435,6 @@
     "Post to chat": "Post to chat",
     "Nothing has played in this event yet.": "Nothing has played in this event yet.",
     "You have been removed from this event.": "You have been removed from this event.",
-    "You are banned from this event.": "You are banned from this event.",
     "Your profile is not available yet. Please try again.": "Your profile is not available yet. Please try again.",
     "The page refreshes itself in {{time}}.": "The page refreshes itself in {{time}}.",
     "See {{nick}} on Slipmat Community": "See {{nick}} on Slipmat Community",
@@ -829,5 +828,6 @@
     "Email: allow from artists you follow": "Email: allow from artists you follow",
     "Your settings were changed elsewhere. Please reload the page and try again.": "Your settings were changed elsewhere. Please reload the page and try again.",
     "Failed to save settings. Please try again.": "Failed to save settings. Please try again.",
-    "Unfinished features that may change or break": "Unfinished features that may change or break"
+    "Unfinished features that may change or break": "Unfinished features that may change or break",
+    "You don't have access to this event.": "You don't have access to this event."
 }

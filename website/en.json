@@ -298,6 +298,11 @@
     "profile.sendingRequest": "Sending request…",
     "profile.supporter": "Supporter",
     "profile.userProfile": "User Profile",
+    "ticket.buyTicket": "Buy ticket",
+    "ticket.listenForFree": "Listen for free",
+    "ticket.payWhatYouWant": "Pay what you want",
+    "ticket.ticket": "Ticket",
+    "ticket.ticketRequired": "Ticket required",
     "tip.anySum": "Any sum",
     "tip.paying": "Paying…",
     "tip.thankYou": "Thank you!",
@@ -829,5 +834,13 @@
     "Your settings were changed elsewhere. Please reload the page and try again.": "Your settings were changed elsewhere. Please reload the page and try again.",
     "Failed to save settings. Please try again.": "Failed to save settings. Please try again.",
     "Unfinished features that may change or break": "Unfinished features that may change or break",
-    "You don't have access to this event.": "You don't have access to this event."
+    "You don't have access to this event.": "You don't have access to this event.",
+    "Your ticket: {{ticket}}": "Your ticket: {{ticket}}",
+    "Log in to buy a ticket": "Log in to buy a ticket",
+    "From {{price}}": "From {{price}}",
+    "Pay at least {{amount}}": "Pay at least {{amount}}",
+    "Pay at most {{amount}}": "Pay at most {{amount}}",
+    "Confirming your payment…": "Confirming your payment…",
+    "You already have a ticket for this event.": "You already have a ticket for this event.",
+    "Ticket sales for this event are closed.": "Ticket sales for this event are closed."
 }

@@ -842,5 +842,6 @@
     "Pay at most {{amount}}": "Pay at most {{amount}}",
     "Confirming your payment…": "Confirming your payment…",
     "You already have a ticket for this event.": "You already have a ticket for this event.",
-    "Ticket sales for this event are closed.": "Ticket sales for this event are closed."
+    "Ticket sales for this event are closed.": "Ticket sales for this event are closed.",
+    "Log in or register to buy tickets": "Log in or register to buy tickets"
 }

@@ -835,12 +835,19 @@
     "Failed to save settings. Please try again.": "Failed to save settings. Please try again.",
     "Unfinished features that may change or break": "Unfinished features that may change or break",
     "You don't have access to this event.": "You don't have access to this event.",
-    "Your ticket: {{ticket}}": "Your ticket: {{ticket}}",
     "From {{price}}": "From {{price}}",
     "Pay at least {{amount}}": "Pay at least {{amount}}",
     "Pay at most {{amount}}": "Pay at most {{amount}}",
     "Confirming your payment…": "Confirming your payment…",
     "You already have a ticket for this event.": "You already have a ticket for this event.",
     "Ticket sales for this event are closed.": "Ticket sales for this event are closed.",
-    "Log in or register to buy tickets": "Log in or register to buy tickets"
+    "You're in · {{ticket}}": "You're in · {{ticket}}",
+    "Grab your ticket": "Grab your ticket",
+    "Grab a ticket": "Grab a ticket",
+    "Log in or sign up free, then you're in.": "Log in or sign up free, then you're in.",
+    "Cancelled event? Full refund.": "Cancelled event? Full refund.",
+    "Don't miss it": "Don't miss it",
+    "Back {{artist}}": "Back {{artist}}",
+    "Tickets only. Your ticket goes straight to {{artist}}.": "Tickets only. Your ticket goes straight to {{artist}}.",
+    "Free to listen. Pay what you want to support the artist.": "Free to listen. Pay what you want to support the artist."
 }

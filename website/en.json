@@ -888,7 +888,6 @@
     "Money tight? Sharing this event with a friend is a free way to support the artist.": "Money tight? Sharing this event with a friend is a free way to support the artist.",
     "Share this event": "Share this event",
     "I don’t want to support the artist. I want to listen for free.": "I don’t want to support the artist. I want to listen for free.",
-    "You could have listened for free. You chose to support {{artist}}. That means more than you know.": "You could have listened for free. You chose to support {{artist}}. That means more than you know.",
     "{{brand}} ending in {{lastFour}}": "{{brand}} ending in {{lastFour}}",
     "This event is no longer available.": "This event is no longer available.",
     "Check your card, amount and currency, then try again.": "Check your card, amount and currency, then try again.",
@@ -906,5 +905,6 @@
     "Channel Settings for #{{channel}}": "Channel Settings for #{{channel}}",
     "Marked as going": "Marked as going",
     "Marked as interested": "Marked as interested",
-    "Marked as can't make it": "Marked as can't make it"
+    "Marked as can't make it": "Marked as can't make it",
+    "Thank you for choosing to support {{artist}}. That means more than you know.": "Thank you for choosing to support {{artist}}. That means more than you know."
 }

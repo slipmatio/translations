@@ -1,0 +1,482 @@
+{
+  "commonCancel": "Cancel",
+  "commonClose": "Close",
+  "commonCopied": "Copied",
+  "commonDismiss": "Dismiss",
+  "commonSending": "Sending…",
+  "commonTryAgain": "Try again",
+  "chatAttachPhoto": "Attach photo",
+  "chatBlock": "Block",
+  "@chatBlock": {
+    "description": "The button that blocks a person: the user no longer sees their messages."
+  },
+  "chatBlockDetail": "You will not see their messages, and they cannot send you direct messages. Slipmat does not tell them.",
+  "chatBlockFailed": "Could not block {name}. {error}",
+  "chatBlockQuestion": "Block {name}?",
+  "chatCancelSending": "Cancel Sending",
+  "chatCancelSendingPhoto": "Cancel sending",
+  "@chatCancelSendingPhoto": {
+    "description": "The button on a photo that the app is sending."
+  },
+  "chatCaptionPlaceholder": "Add a caption",
+  "chatCaptionSlash": "A caption cannot start with a slash.",
+  "chatCommandReconnecting": "Chat is reconnecting. Try again once it reconnects.",
+  "chatCommandTimeout": "Command {command} timed out",
+  "chatConnecting": "Connecting…",
+  "chatCopyImage": "Copy Image",
+  "chatCopyPhotoFailed": "Could not copy the photo. {error}",
+  "chatCopySelectedText": "Copy Selected Text",
+  "chatCopyText": "Copy Text",
+  "chatDelete": "Delete",
+  "@chatDelete": {
+    "description": "Deletes a message."
+  },
+  "chatDeleteDetail": "It will be deleted for everyone in this chat.",
+  "chatDeleteFailed": "Could not delete the message. {error}",
+  "chatDeleteMenu": "Delete…",
+  "@chatDeleteMenu": {
+    "description": "The menu item that asks whether to delete the user's own message."
+  },
+  "chatDeleteQuestion": "Delete this message?",
+  "chatDeliveryUnconfirmed": "Delivery unconfirmed. Check the chat before retrying.",
+  "chatDirectMessage": "Direct message",
+  "@chatDirectMessage": {
+    "description": "Under the name of a direct message chat with one person."
+  },
+  "chatDownloadPhotoStatus": "Could not download the photo (HTTP {status}).",
+  "chatDownloadPhotoUnreachable": "Could not download the photo. Check your connection and try again.",
+  "chatDropPhoto": "Drop photo here",
+  "chatImageFormat": "Unsupported image format.",
+  "chatInfo": "Chat info",
+  "@chatInfo": {
+    "description": "What screen readers say about the name of the open chat, which opens its info."
+  },
+  "chatInfoAdmin": "admin",
+  "@chatInfoAdmin": {
+    "description": "Next to a channel member who is an admin of the channel."
+  },
+  "chatInfoBlockUser": "Block User",
+  "chatInfoChannel": "Channel Info",
+  "chatInfoCommunityProfile": "Community profile",
+  "chatInfoLeave": "Leave Channel",
+  "chatInfoLink": "Link",
+  "@chatInfoLink": {
+    "description": "The label of the web address of a channel."
+  },
+  "chatInfoMembersHeading": "{count, plural, one {# Member} other {# Members}}",
+  "chatInfoNotifications": "Notifications",
+  "@chatInfoNotifications": {
+    "description": "The switch that turns on notifications for one chat."
+  },
+  "chatInfoTopic": "Topic",
+  "@chatInfoTopic": {
+    "description": "The label of the topic of a channel."
+  },
+  "chatInfoUnblockUser": "Unblock User",
+  "chatInfoUser": "User Info",
+  "chatInfoUsername": "Username",
+  "chatLastSeenOn": "last seen {date}",
+  "chatLastSeenRecently": "last seen recently",
+  "chatLastSeenToday": "last seen today at {time}",
+  "chatLastSeenYesterday": "last seen yesterday at {time}",
+  "chatLeave": "Leave",
+  "@chatLeave": {
+    "description": "The button that confirms that the user leaves a channel."
+  },
+  "chatLeaveDetail": "You will no longer get its messages. You can join it again later.",
+  "chatLeaveFailed": "Could not leave {channel}. {error}",
+  "chatLeaveQuestion": "Leave {channel}?",
+  "chatList": "Chats",
+  "@chatList": {
+    "description": "What screen readers say about the list of chats."
+  },
+  "chatLoadFailed": "Could not load chats",
+  "chatLoading": "Loading chats…",
+  "chatLoadingMessages": "Loading messages…",
+  "chatMentionMembers": "Members",
+  "@chatMentionMembers": {
+    "description": "What screen readers say about the list of members to mention."
+  },
+  "chatMessageAs": "Message as {name}",
+  "@chatMessageAs": {
+    "description": "The placeholder of the message field. name is the artist or the user that the message comes from."
+  },
+  "chatMessagePlaceholder": "Write a message...",
+  "chatMessageShort": "Message",
+  "@chatMessageShort": {
+    "description": "The placeholder of a narrow message field."
+  },
+  "chatMembers":"{count, plural, one {# member} other {# members}}",
+  "chatMembersOnline": "{count, plural, one {# member} other {# members}}, {online, plural, one {# online} other {# online}}",
+  "chatMuted": "Muted",
+  "@chatMuted": {
+    "description": "What screen readers say about the icon of a muted chat."
+  },
+  "chatNoMatches": "No matching chats",
+  "chatNoMessages": "No messages yet",
+  "chatNone": "No chats yet",
+  "chatOnline": "online",
+  "chatOnlyPhotos": "Only photos can be sent.",
+  "@chatOnline": {
+    "description": "The status of a person who uses Slipmat now."
+  },
+  "chatOpenDirectFailed": "Could not open direct messages. {error}",
+  "chatPhoto": "Photo",
+  "chatPhotoFiles": "Photos",
+  "@chatPhotoFiles": {
+    "description": "The name of the file type in the dialog that chooses a photo."
+  },
+  "chatPhotoTooBig": "A photo can be up to 50 MB.",
+  "chatPin": "Pin",
+  "@chatPin": {
+    "description": "The menu item that keeps a chat at the top of the chat list."
+  },
+  "chatPinLimit": "{count, plural, one {You can pin up to # chat. Unpin it to pin another.} other {You can pin up to # chats. Unpin one to pin another.}}",
+  "chatPinned": "Pinned",
+  "@chatPinned": {
+    "description": "What screen readers say about the icon of a pinned chat."
+  },
+  "chatPinsSaveFailed": "Could not save pinned chats. {error}",
+  "chatPreviewCommunity": "Slipmat Community",
+  "@chatPreviewCommunity": {
+    "description": "The site of a link to a community profile on Slipmat."
+  },
+  "chatPreviewDraft": "Draft: {text}",
+  "chatPreviewFrom": "{name}: {text}",
+  "@chatPreviewFrom": {
+    "description": "The last message of a chat in the chat list, after the name of its sender."
+  },
+  "chatPreviewOpenIn": "Open in…",
+  "@chatPreviewOpenIn": {
+    "description": "Tooltip of a link card that opens the music in a service of the user's choice."
+  },
+  "chatPreviewOpenTitleIn": "Open {title} in…",
+  "chatPreviewOriginalLink": "Original Link",
+  "chatPreviewOwn": "You: {text}",
+  "@chatPreviewOwn": {
+    "description": "The last message of a chat in the chat list, when the user sent it."
+  },
+  "chatProfileCommunity": "Community",
+  "@chatProfileCommunity": {
+    "description": "The label of the link to a person's community profile on Slipmat."
+  },
+  "chatProfileJoined": "Joined",
+  "@chatProfileJoined": {
+    "description": "The label of the month when a person joined Slipmat."
+  },
+  "chatProfileLocalTime": "Local time",
+  "@chatProfileLocalTime": {
+    "description": "The label of the time where a person lives."
+  },
+  "chatProfileLocation": "Location",
+  "chatProfileMessage": "Message",
+  "@chatProfileMessage": {
+    "description": "The button that opens direct messages with a person."
+  },
+  "chatProfileOpenCommunity": "Open community profile",
+  "chatProfileView": "View profile",
+  "chatPreviewWebsite": "Website",
+  "@chatPreviewWebsite": {
+    "description": "The name of an artist's own website among links to music services."
+  },
+  "chatReconnecting": "Reconnecting…",
+  "chatRemovePhoto": "Remove photo",
+  "chatReport": "Report",
+  "@chatReport": {
+    "description": "The button that sends a message to the Slipmat moderators."
+  },
+  "chatReportDetail": "Slipmat moderators will review it.",
+  "chatReportFailed": "Could not report the message. {error}",
+  "chatReportMenu": "Report…",
+  "chatReportQuestion": "Report this message?",
+  "chatReported": "Message reported",
+  "chatRetry": "Retry",
+  "@chatRetry": {
+    "description": "Sends a message again after it failed."
+  },
+  "chatSaveImageAs": "Save Image As…",
+  "chatSavePhotoFailed": "Could not save the photo. {error}",
+  "chatSearch": "Search channels",
+  "chatSendAs": "Send as {name}",
+  "chatSendFailed": "Send failed · Retry",
+  "chatSendMessage": "Send message",
+  "chatSendMessageTooltip": "Send message (Enter)",
+  "chatStorageSaveFailed": "Could not save chats on this device.",
+  "chatStorageUnavailable": "Local chat storage is unavailable. Changes will not be saved.",
+  "chatTooLong": "{count, plural, one {Messages can contain up to # character.} other {Messages can contain up to # characters.}}",
+  "chatUnblock": "Unblock",
+  "chatUnblockFailed": "Could not unblock this user. {error}",
+  "chatUnknownCommand": "Unknown command: {command}",
+  "chatUnknownPerson": "Unknown",
+  "@chatUnknownPerson": {
+    "description": "The name of a person whose name the app does not know."
+  },
+  "chatUnpin": "Unpin",
+  "chatViewPhoto": "View photo",
+  "apiBadResponse": "Could not read the response from Slipmat.",
+  "apiSessionExpired": "Your session has expired. Sign in again.",
+  "apiStatus": "Slipmat returned HTTP {status}. Try again.",
+  "apiUnreachable": "Could not reach Slipmat. Check your connection and try again.",
+  "authCheckingSession": "Checking your session…",
+  "authContinueInBrowser": "Continue in your browser to sign in.",
+  "authReadFailed": "Could not read the saved session.",
+  "authRemoveExpiredFailed": "Could not remove the expired session.",
+  "authRemoveFailed": "Could not remove your saved session.",
+  "authRevokeFailed": "Signed out here, but Slipmat could not revoke this session.",
+  "authSaveFailed": "Could not save your session securely.",
+  "authSignIn": "Sign in with Slipmat",
+  "authSigningOut": "Signing out…",
+  "eventsGoingCount": "{count, plural, one {# going} other {# going}}",
+  "@eventsGoingCount": {
+    "description": "How many people RSVPed Going to an event."
+  },
+  "eventsJoinNow": "Join now",
+  "eventsLoading": "Loading events",
+  "eventsNoneLive": "No live events right now",
+  "eventsNoneUpcoming": "{days, plural, one {Nothing scheduled in the next # day.} other {Nothing scheduled in the next # days.}}",
+  "eventsRefreshLiveFailed": "Could not refresh live events. {error}",
+  "eventsRefreshUpcomingFailed": "Could not refresh upcoming events. {error}",
+  "eventsRsvp": "RSVP",
+  "@eventsRsvp": {
+    "description": "The button that answers whether the user comes to an event, before they answer."
+  },
+  "eventsRsvpChange": "{answer} · Change RSVP",
+  "@eventsRsvpChange": {
+    "description": "Tooltip of the RSVP button. answer is the user's answer, such as Going."
+  },
+  "eventsRsvpClear": "Clear RSVP",
+  "eventsRsvpFailed": "Could not save your RSVP. {error}",
+  "eventsRsvpFor": "{answer} for {event}",
+  "@eventsRsvpFor": {
+    "description": "What screen readers say about the RSVP button. answer is RSVP or the user's answer, such as Going."
+  },
+  "eventsRsvpGoing": "Going",
+  "@eventsRsvpGoing": {
+    "description": "An RSVP answer: the user comes to the event."
+  },
+  "eventsRsvpMaybe": "Maybe",
+  "@eventsRsvpMaybe": {
+    "description": "An RSVP answer: the user may come to the event."
+  },
+  "eventsRsvpNotGoing": "Can’t make it",
+  "@eventsRsvpNotGoing": {
+    "description": "An RSVP answer: the user does not come to the event."
+  },
+  "eventsStartsInDays": "{days, plural, one {in # day} other {in # days}}",
+  "@eventsStartsInDays": {
+    "description": "When an event starts, after \"Upcoming:\"."
+  },
+  "eventsStartsToday": "today {time}",
+  "@eventsStartsToday": {
+    "description": "When an event starts, after \"Upcoming:\"."
+  },
+  "eventsStartsTomorrow": "tomorrow {time}",
+  "@eventsStartsTomorrow": {
+    "description": "When an event starts, after \"Upcoming:\"."
+  },
+  "eventsTicketRequired": "Ticket required",
+  "eventsTitleByArtist": "{title} by {artist}",
+  "eventsUpNext": "Up next   ·   {day}, {time}",
+  "@eventsUpNext": {
+    "description": "Above the next upcoming event. day is Today, Tomorrow or a date."
+  },
+  "eventsUpcoming": "Upcoming",
+  "@eventsUpcoming": {
+    "description": "The heading of the list of upcoming events."
+  },
+  "eventsUpcomingAt": "Upcoming: {when}",
+  "@eventsUpcomingAt": {
+    "description": "When the next event of a channel's artist starts, as \"today 20:00\" or \"in 3 days\"."
+  },
+  "eventsUpcomingRange":"{days, plural, one {Next # day  ·  Local time} other {Next # days  ·  Local time}}",
+  "linkBrowserFailed":"Could not open your browser.",
+  "linkCopy": "Copy Link",
+  "linkOpen": "Open Link",
+  "linkOpenInBrowser": "Open in browser",
+  "menuSettings": "Settings…",
+  "requestsAllSongs": "All songs",
+  "requestsAlreadyQueued": "This is already in the queue.",
+  "requestsAlreadyYours": "You already requested this.",
+  "requestsAnySong": "Any song by this artist",
+  "requestsAnySongButton": "Request any song",
+  "requestsAnySongByArtist": "Request any song by this artist",
+  "requestsArtists": "Artists",
+  "@requestsArtists": {
+    "description": "The heading of the list of artists whose songs the user can request."
+  },
+  "requestsAsTyped": "Request as typed",
+  "@requestsAsTyped": {
+    "description": "The button that requests the text of the search field as the song."
+  },
+  "requestsAttachFile": "Attach song file…",
+  "requestsAudioFiles": "Audio",
+  "@requestsAudioFiles": {
+    "description": "The name of the file type in the dialog that chooses a song file."
+  },
+  "requestsBrowse": "Browse",
+  "@requestsBrowse": {
+    "description": "The tab that shows the songs that the user can request."
+  },
+  "requestsBrowseSongs": "Browse songs",
+  "requestsClosed": "Requests are closed",
+  "requestsCollectionFailed": "Could not load the collection. {error}",
+  "requestsCollectionLoading": "Loading collection…",
+  "requestsFileTooBig": "The file is too big. The limit is 100 MB.",
+  "requestsFileType": "Choose an MP3, WAV or M4A file.",
+  "requestsFor": "{requests} for {event}",
+  "@requestsFor": {
+    "description": "Tooltip of the button that opens the requests of an event. requests is Requests or Shout-outs."
+  },
+  "requestsLeft": "{count, plural, one {# request left} other {# requests left}}",
+  "requestsListener": "Listener",
+  "@requestsListener": {
+    "description": "Who made a request, when the app does not know their name."
+  },
+  "requestsLoadingQueue": "Loading queue…",
+  "requestsMakeShoutout": "Make it a shout-out",
+  "requestsMessageHint": "Only the artist can read your message.",
+  "requestsMessageLabel": "Message to the artist (optional)",
+  "requestsMessagePlaceholder": "Add a note about your request",
+  "requestsNoArtists": "No matching artists",
+  "requestsNoShoutouts": "No pending shout-outs",
+  "requestsNotFoundHint": "Can’t find it? Choose “{button}”.",
+  "@requestsNotFoundHint": {
+    "description": "button is the label of the Request as typed button."
+  },
+  "requestsOpen": "Open",
+  "@requestsOpen": {
+    "description": "The status of requests that the artist takes, without a limit per listener."
+  },
+  "requestsQueue": "Queue",
+  "@requestsQueue": {
+    "description": "The tab that shows the requests that listeners sent."
+  },
+  "requestsQueueEmpty": "The queue is empty",
+  "requestsQueueTitle": "Request queue",
+  "requestsRefresh": "Refresh queue",
+  "requestsRemoveFile": "Remove",
+  "@requestsRemoveFile": {
+    "description": "The button that removes the attached song file from a request."
+  },
+  "requestsRemoveVote": "Remove vote",
+  "requestsRemoveVoteFor": "Remove vote for {title}",
+  "requestsRequested": "Requested",
+  "@requestsRequested": {
+    "description": "Next to a song that the user requested."
+  },
+  "requestsRequests": "Requests",
+  "@requestsRequests": {
+    "description": "The button and the window of the song requests of an event."
+  },
+  "requestsSearch": "Search for a song or an artist",
+  "requestsSearchHint": "Type the song you want in the search field.",
+  "requestsSend": "Send request",
+  "requestsSendShoutout": "Send a shout-out",
+  "requestsSendShoutoutButton": "Send shout-out",
+  "requestsSent": "Request sent",
+  "requestsShoutout": "Shout-out",
+  "@requestsShoutout": {
+    "description": "A message that the artist can share with everyone listening."
+  },
+  "requestsShoutoutHint": "The artist can share this with everyone listening.",
+  "requestsShoutoutPlaceholder": "Write your shout-out",
+  "requestsShoutoutSent": "Shout-out sent",
+  "requestsShoutouts": "Shout-outs",
+  "@requestsShoutouts": {
+    "description": "The button and the window of the shout-outs of an event that takes only shout-outs."
+  },
+  "requestsShoutoutsLeft": "{count, plural, one {# shout-out left} other {# shout-outs left}}",
+  "requestsSongCount": "{count, plural, one {# song} other {# songs}}",
+  "requestsSongs": "Songs",
+  "@requestsSongs": {
+    "description": "The heading of the songs that match the search."
+  },
+  "requestsStatusPlayed": "Played",
+  "requestsStatusQueued": "Playing soon",
+  "requestsStatusUnavailable": "Not available",
+  "requestsVote": "Vote for it",
+  "requestsVoteAdded": "Vote added",
+  "requestsVoteFor": "Vote for {title}",
+  "requestsVoteRemoved": "Vote removed",
+  "requestsVoted": "Voted",
+  "@requestsVoted": {
+    "description": "Next to a song that the user voted for."
+  },
+  "requestsWindowTitle": "{requests} · {event}",
+  "@requestsWindowTitle": {
+    "description": "The title of the requests window. requests is Requests or Shout-outs."
+  },
+  "requestsWithdraw": "Withdraw",
+  "@requestsWithdraw": {
+    "description": "The button that takes back the user's own request."
+  },
+  "requestsWithdrawDetail": "This will free up a slot.",
+  "requestsWithdrawQuestion": "Withdraw “{title}”?",
+  "requestsWithdrawn": "Withdrawn",
+  "requestsYou": "You",
+  "@requestsYou": {
+    "description": "Who made a request, when the user made it."
+  },
+  "requestsYourShoutouts": "Your shout-outs",
+  "settingsBlockedUsers":"Blocked Users",
+  "settingsChat": "Chat",
+  "@settingsChat": {
+    "description": "The heading of the chat settings."
+  },
+  "settingsChatSaveFailed": "Couldn’t save chat settings. Try again.",
+  "settingsDirectMessageSounds":"Direct message sounds",
+  "settingsMentionSounds": "Mention sounds",
+  "settingsNoBlockedUsers": "No blocked users",
+  "settingsNotifications": "Notifications",
+  "@settingsNotifications": {
+    "description": "The heading of the notification settings."
+  },
+  "settingsPlaySounds": "Play sounds on this device",
+  "settingsShowImages": "Show images",
+  "settingsShowLinkPreviews": "Show link previews",
+  "settingsShowNotifications": "Show notifications",
+  "settingsSignOut": "Sign Out",
+  "settingsTitle": "Settings",
+  "@settingsTitle": {
+    "description": "The title of the settings window."
+  },
+  "tabChat": "Chat",
+  "@tabChat": {
+    "description": "The tab of the main window that shows the chats."
+  },
+  "tabChatCount": "Unread messages",
+  "tabEvents": "Events",
+  "@tabEvents": {
+    "description": "The tab of the main window that shows live and upcoming events."
+  },
+  "tabEventsCount": "Live events",
+  "tabsView": "View",
+  "@tabsView": {
+    "description": "What screen readers say about the tabs of the main window."
+  },
+  "tabCount":"{label}: {count}",
+  "@tabCount": {
+    "description": "What screen readers say about a tab with a count, such as \"Unread messages: 3\".",
+    "placeholders": {
+      "label": { "type": "String" },
+      "count": { "type": "int" }
+    }
+  },
+  "timeHoursMinutes": "{hours} h {minutes} min",
+  "@timeHoursMinutes": {
+    "description": "How long a live event has run. Minutes always have two digits, as \"1 h 05 min\"."
+  },
+  "timeJustStarted": "Just started",
+  "timeMinutes": "{minutes} min",
+  "@timeMinutes": {
+    "description": "How long a live event has run, under one hour."
+  },
+  "timeStartsAt": "Starts at {time}",
+  "timeToday": "Today",
+  "timeTomorrow": "Tomorrow",
+  "timeYesterday": "Yesterday",
+  "updateButton": "Update",
+  "@updateButton": {
+    "description": "The button that installs a new version of the app."
+  }
+}

@@ -245,6 +245,7 @@
     "live.slipmatLogo": "Slipmat logo",
     "live.startListening": "Start Listening!",
     "live.stayConnected": "Stay connected",
+    "live.stream": "Stream",
     "live.supportSlipmat": "Support Slipmat",
     "live.supportType": "Support type",
     "live.tip": "Tip",
@@ -258,6 +259,7 @@
     "nowPlaying.recentlyPlayed": "Recently played",
     "payment.amount": "Amount",
     "payment.anonymous": "Anonymous",
+    "payment.card": "Card",
     "payment.currency": "Currency",
     "payment.customAmount": "Custom amount",
     "payment.donate": "Donate",
@@ -702,6 +704,7 @@
     "event.linkCopied": "Link copied",
     "event.listen": "Listen",
     "event.live": "Live",
+    "event.moreApps": "More apps",
     "event.nothingScheduled": "Nothing scheduled",
     "event.proposingDates": "Proposing dates",
     "event.retry": "Retry",
@@ -782,7 +785,6 @@
     "Could not open sharing. Copy the link instead.": "Could not open sharing. Copy the link instead.",
     "Copy the event link or share it on a social site.": "Copy the event link or share it on a social site.",
     "Copy the event link": "Copy the event link",
-    "More apps": "More apps",
     "An episode of": "An episode of",
     "Nothing scheduled right now. {{followLink}} to hear about the next one.": "Nothing scheduled right now. {{followLink}} to hear about the next one.",
     "Date not set": "Date not set",
@@ -866,5 +868,9 @@
     "Money tight? Sharing this event with a friend is a free way to support the artist.": "Money tight? Sharing this event with a friend is a free way to support the artist.",
     "Share this event": "Share this event",
     "I don’t want to support the artist. I want to listen for free.": "I don’t want to support the artist. I want to listen for free.",
-    "You could have listened for free. You chose to support {{artist}}. That means more than you know.": "You could have listened for free. You chose to support {{artist}}. That means more than you know."
+    "You could have listened for free. You chose to support {{artist}}. That means more than you know.": "You could have listened for free. You chose to support {{artist}}. That means more than you know.",
+    "{{brand}} ending in {{lastFour}}": "{{brand}} ending in {{lastFour}}",
+    "This event is no longer available.": "This event is no longer available.",
+    "Check your card, amount and currency, then try again.": "Check your card, amount and currency, then try again.",
+    "Listening to {{title}} by {{artist}} on Slipmat": "Listening to {{title}} by {{artist}} on Slipmat"
 }

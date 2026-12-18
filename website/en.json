@@ -861,7 +861,6 @@
     "{{artist}} is giving you this show for free. If you love what you hear, buying a ticket helps make the next event possible.": "{{artist}} is giving you this show for free. If you love what you hear, buying a ticket helps make the next event possible.",
     "You make this possible.": "You make this possible.",
     "This music is a gift.": "This music is a gift.",
-    "Buy a ticket": "Buy a ticket",
     "Know someone who would love this music? Invite them to listen with you.": "Know someone who would love this music? Invite them to listen with you.",
     "Money tight? Sharing this event with a friend is a free way to support the artist.": "Money tight? Sharing this event with a friend is a free way to support the artist.",
     "Share this event": "Share this event",
@@ -872,5 +871,7 @@
     "Check your card, amount and currency, then try again.": "Check your card, amount and currency, then try again.",
     "Listening to {{title}} by {{artist}} on Slipmat": "Listening to {{title}} by {{artist}} on Slipmat",
     "Welcome, {{name}}! Thank you for being here.": "Welcome, {{name}}! Thank you for being here.",
-    "Welcome! Thank you for being here.": "Welcome! Thank you for being here."
+    "Welcome! Thank you for being here.": "Welcome! Thank you for being here.",
+    "Buy support ticket for {{amount}}": "Buy support ticket for {{amount}}",
+    "Buy a support ticket": "Buy a support ticket"
 }

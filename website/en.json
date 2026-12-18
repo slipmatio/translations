@@ -870,5 +870,7 @@
     "{{brand}} ending in {{lastFour}}": "{{brand}} ending in {{lastFour}}",
     "This event is no longer available.": "This event is no longer available.",
     "Check your card, amount and currency, then try again.": "Check your card, amount and currency, then try again.",
-    "Listening to {{title}} by {{artist}} on Slipmat": "Listening to {{title}} by {{artist}} on Slipmat"
+    "Listening to {{title}} by {{artist}} on Slipmat": "Listening to {{title}} by {{artist}} on Slipmat",
+    "Welcome, {{name}}! Thank you for being here.": "Welcome, {{name}}! Thank you for being here.",
+    "Welcome! Thank you for being here.": "Welcome! Thank you for being here."
 }

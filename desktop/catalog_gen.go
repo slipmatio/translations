@@ -3299,6 +3299,522 @@ func (msgs Messages) TabChatCount() string {
 	return Catalog.Format(msgs.locale, "tabChatCount", nil)
 }
 
+// TabCommunity says "Community"
+// in the language the app shows.
+func TabCommunity() string {
+	return Catalog.Say("tabCommunity", nil)
+}
+
+// TabCommunity says "Community"
+// in the language of msgs.
+func (msgs Messages) TabCommunity() string {
+	return Catalog.Format(msgs.locale, "tabCommunity", nil)
+}
+
+// TabCommunityCount says "Unread comments"
+// in the language the app shows.
+func TabCommunityCount() string {
+	return Catalog.Say("tabCommunityCount", nil)
+}
+
+// TabCommunityCount says "Unread comments"
+// in the language of msgs.
+func (msgs Messages) TabCommunityCount() string {
+	return Catalog.Format(msgs.locale, "tabCommunityCount", nil)
+}
+
+// CommunityJoin says "Join Community"
+// in the language the app shows.
+func CommunityJoin() string {
+	return Catalog.Say("communityJoin", nil)
+}
+
+// CommunityJoin says "Join Community"
+// in the language of msgs.
+func (msgs Messages) CommunityJoin() string {
+	return Catalog.Format(msgs.locale, "communityJoin", nil)
+}
+
+// CommunityWelcome says "Share photos and leave comments for other music lovers."
+// in the language the app shows.
+func CommunityWelcome() string {
+	return Catalog.Say("communityWelcome", nil)
+}
+
+// CommunityWelcome says "Share photos and leave comments for other music lovers."
+// in the language of msgs.
+func (msgs Messages) CommunityWelcome() string {
+	return Catalog.Format(msgs.locale, "communityWelcome", nil)
+}
+
+// CommunitySetup says "Add a profile photo and a city on Slipmat to join."
+// in the language the app shows.
+func CommunitySetup() string {
+	return Catalog.Say("communitySetup", nil)
+}
+
+// CommunitySetup says "Add a profile photo and a city on Slipmat to join."
+// in the language of msgs.
+func (msgs Messages) CommunitySetup() string {
+	return Catalog.Format(msgs.locale, "communitySetup", nil)
+}
+
+// CommunitySetupLink says "Finish setup on Slipmat"
+// in the language the app shows.
+func CommunitySetupLink() string {
+	return Catalog.Say("communitySetupLink", nil)
+}
+
+// CommunitySetupLink says "Finish setup on Slipmat"
+// in the language of msgs.
+func (msgs Messages) CommunitySetupLink() string {
+	return Catalog.Format(msgs.locale, "communitySetupLink", nil)
+}
+
+// CommunityRefresh says "Refresh"
+// in the language the app shows.
+func CommunityRefresh() string {
+	return Catalog.Say("communityRefresh", nil)
+}
+
+// CommunityRefresh says "Refresh"
+// in the language of msgs.
+func (msgs Messages) CommunityRefresh() string {
+	return Catalog.Format(msgs.locale, "communityRefresh", nil)
+}
+
+// CommunitySearch says "Open a member by username"
+// in the language the app shows.
+func CommunitySearch() string {
+	return Catalog.Say("communitySearch", nil)
+}
+
+// CommunitySearch says "Open a member by username"
+// in the language of msgs.
+func (msgs Messages) CommunitySearch() string {
+	return Catalog.Format(msgs.locale, "communitySearch", nil)
+}
+
+// CommunityMyPhotos says "My photos"
+// in the language the app shows.
+func CommunityMyPhotos() string {
+	return Catalog.Say("communityMyPhotos", nil)
+}
+
+// CommunityMyPhotos says "My photos"
+// in the language of msgs.
+func (msgs Messages) CommunityMyPhotos() string {
+	return Catalog.Format(msgs.locale, "communityMyPhotos", nil)
+}
+
+// CommunityPhotos says "Photos"
+// in the language the app shows.
+func CommunityPhotos() string {
+	return Catalog.Say("communityPhotos", nil)
+}
+
+// CommunityPhotos says "Photos"
+// in the language of msgs.
+func (msgs Messages) CommunityPhotos() string {
+	return Catalog.Format(msgs.locale, "communityPhotos", nil)
+}
+
+// CommunityNew says "New comments"
+// in the language the app shows.
+func CommunityNew() string {
+	return Catalog.Say("communityNew", nil)
+}
+
+// CommunityNew says "New comments"
+// in the language of msgs.
+func (msgs Messages) CommunityNew() string {
+	return Catalog.Format(msgs.locale, "communityNew", nil)
+}
+
+// CommunityLatest says "Latest"
+// in the language the app shows.
+func CommunityLatest() string {
+	return Catalog.Say("communityLatest", nil)
+}
+
+// CommunityLatest says "Latest"
+// in the language of msgs.
+func (msgs Messages) CommunityLatest() string {
+	return Catalog.Format(msgs.locale, "communityLatest", nil)
+}
+
+// CommunityPeople says "People"
+// in the language the app shows.
+func CommunityPeople() string {
+	return Catalog.Say("communityPeople", nil)
+}
+
+// CommunityPeople says "People"
+// in the language of msgs.
+func (msgs Messages) CommunityPeople() string {
+	return Catalog.Format(msgs.locale, "communityPeople", nil)
+}
+
+// CommunityComments says "Comments"
+// in the language the app shows.
+func CommunityComments() string {
+	return Catalog.Say("communityComments", nil)
+}
+
+// CommunityComments says "Comments"
+// in the language of msgs.
+func (msgs Messages) CommunityComments() string {
+	return Catalog.Format(msgs.locale, "communityComments", nil)
+}
+
+// CommunityJoined says "Joined {date}"
+// in the language the app shows.
+func CommunityJoined(date string) string {
+	return Catalog.Say("communityJoined", map[string]any{"date": date})
+}
+
+// CommunityJoined says "Joined {date}"
+// in the language of msgs.
+func (msgs Messages) CommunityJoined(date string) string {
+	return Catalog.Format(msgs.locale, "communityJoined", map[string]any{"date": date})
+}
+
+// CommunityNoActivity says "Nothing here yet"
+// in the language the app shows.
+func CommunityNoActivity() string {
+	return Catalog.Say("communityNoActivity", nil)
+}
+
+// CommunityNoActivity says "Nothing here yet"
+// in the language of msgs.
+func (msgs Messages) CommunityNoActivity() string {
+	return Catalog.Format(msgs.locale, "communityNoActivity", nil)
+}
+
+// CommunityNoComments says "No comments yet"
+// in the language the app shows.
+func CommunityNoComments() string {
+	return Catalog.Say("communityNoComments", nil)
+}
+
+// CommunityNoComments says "No comments yet"
+// in the language of msgs.
+func (msgs Messages) CommunityNoComments() string {
+	return Catalog.Format(msgs.locale, "communityNoComments", nil)
+}
+
+// CommunityComment says "Write a comment"
+// in the language the app shows.
+func CommunityComment() string {
+	return Catalog.Say("communityComment", nil)
+}
+
+// CommunityComment says "Write a comment"
+// in the language of msgs.
+func (msgs Messages) CommunityComment() string {
+	return Catalog.Format(msgs.locale, "communityComment", nil)
+}
+
+// CommunityPrivate says "Private"
+// in the language the app shows.
+func CommunityPrivate() string {
+	return Catalog.Say("communityPrivate", nil)
+}
+
+// CommunityPrivate says "Private"
+// in the language of msgs.
+func (msgs Messages) CommunityPrivate() string {
+	return Catalog.Format(msgs.locale, "communityPrivate", nil)
+}
+
+// CommunityPrivateHint says "Only you and the photo owner can read this."
+// in the language the app shows.
+func CommunityPrivateHint() string {
+	return Catalog.Say("communityPrivateHint", nil)
+}
+
+// CommunityPrivateHint says "Only you and the photo owner can read this."
+// in the language of msgs.
+func (msgs Messages) CommunityPrivateHint() string {
+	return Catalog.Format(msgs.locale, "communityPrivateHint", nil)
+}
+
+// CommunityHidden says "Hidden"
+// in the language the app shows.
+func CommunityHidden() string {
+	return Catalog.Say("communityHidden", nil)
+}
+
+// CommunityHidden says "Hidden"
+// in the language of msgs.
+func (msgs Messages) CommunityHidden() string {
+	return Catalog.Format(msgs.locale, "communityHidden", nil)
+}
+
+// CommunityPhotoGone says "This photo is no longer available."
+// in the language the app shows.
+func CommunityPhotoGone() string {
+	return Catalog.Say("communityPhotoGone", nil)
+}
+
+// CommunityPhotoGone says "This photo is no longer available."
+// in the language of msgs.
+func (msgs Messages) CommunityPhotoGone() string {
+	return Catalog.Format(msgs.locale, "communityPhotoGone", nil)
+}
+
+// CommunityPrevious says "Previous photo"
+// in the language the app shows.
+func CommunityPrevious() string {
+	return Catalog.Say("communityPrevious", nil)
+}
+
+// CommunityPrevious says "Previous photo"
+// in the language of msgs.
+func (msgs Messages) CommunityPrevious() string {
+	return Catalog.Format(msgs.locale, "communityPrevious", nil)
+}
+
+// CommunityNext says "Next photo"
+// in the language the app shows.
+func CommunityNext() string {
+	return Catalog.Say("communityNext", nil)
+}
+
+// CommunityNext says "Next photo"
+// in the language of msgs.
+func (msgs Messages) CommunityNext() string {
+	return Catalog.Format(msgs.locale, "communityNext", nil)
+}
+
+// CommunityMore says "More actions"
+// in the language the app shows.
+func CommunityMore() string {
+	return Catalog.Say("communityMore", nil)
+}
+
+// CommunityMore says "More actions"
+// in the language of msgs.
+func (msgs Messages) CommunityMore() string {
+	return Catalog.Format(msgs.locale, "communityMore", nil)
+}
+
+// CommunityEdit says "Edit caption"
+// in the language the app shows.
+func CommunityEdit() string {
+	return Catalog.Say("communityEdit", nil)
+}
+
+// CommunityEdit says "Edit caption"
+// in the language of msgs.
+func (msgs Messages) CommunityEdit() string {
+	return Catalog.Format(msgs.locale, "communityEdit", nil)
+}
+
+// CommunitySave says "Save"
+// in the language the app shows.
+func CommunitySave() string {
+	return Catalog.Say("communitySave", nil)
+}
+
+// CommunitySave says "Save"
+// in the language of msgs.
+func (msgs Messages) CommunitySave() string {
+	return Catalog.Format(msgs.locale, "communitySave", nil)
+}
+
+// CommunityHide says "Hide photo"
+// in the language the app shows.
+func CommunityHide() string {
+	return Catalog.Say("communityHide", nil)
+}
+
+// CommunityHide says "Hide photo"
+// in the language of msgs.
+func (msgs Messages) CommunityHide() string {
+	return Catalog.Format(msgs.locale, "communityHide", nil)
+}
+
+// CommunityUnhide says "Unhide photo"
+// in the language the app shows.
+func CommunityUnhide() string {
+	return Catalog.Say("communityUnhide", nil)
+}
+
+// CommunityUnhide says "Unhide photo"
+// in the language of msgs.
+func (msgs Messages) CommunityUnhide() string {
+	return Catalog.Format(msgs.locale, "communityUnhide", nil)
+}
+
+// CommunityDefault says "Show first in Community"
+// in the language the app shows.
+func CommunityDefault() string {
+	return Catalog.Say("communityDefault", nil)
+}
+
+// CommunityDefault says "Show first in Community"
+// in the language of msgs.
+func (msgs Messages) CommunityDefault() string {
+	return Catalog.Format(msgs.locale, "communityDefault", nil)
+}
+
+// CommunityRemovePhoto says "Delete this photo?"
+// in the language the app shows.
+func CommunityRemovePhoto() string {
+	return Catalog.Say("communityRemovePhoto", nil)
+}
+
+// CommunityRemovePhoto says "Delete this photo?"
+// in the language of msgs.
+func (msgs Messages) CommunityRemovePhoto() string {
+	return Catalog.Format(msgs.locale, "communityRemovePhoto", nil)
+}
+
+// CommunityRemoveDetail says "This also deletes all comments on the photo."
+// in the language the app shows.
+func CommunityRemoveDetail() string {
+	return Catalog.Say("communityRemoveDetail", nil)
+}
+
+// CommunityRemoveDetail says "This also deletes all comments on the photo."
+// in the language of msgs.
+func (msgs Messages) CommunityRemoveDetail() string {
+	return Catalog.Format(msgs.locale, "communityRemoveDetail", nil)
+}
+
+// CommunityRemoveComment says "Delete this comment?"
+// in the language the app shows.
+func CommunityRemoveComment() string {
+	return Catalog.Say("communityRemoveComment", nil)
+}
+
+// CommunityRemoveComment says "Delete this comment?"
+// in the language of msgs.
+func (msgs Messages) CommunityRemoveComment() string {
+	return Catalog.Format(msgs.locale, "communityRemoveComment", nil)
+}
+
+// CommunityUndoReport says "Undo report"
+// in the language the app shows.
+func CommunityUndoReport() string {
+	return Catalog.Say("communityUndoReport", nil)
+}
+
+// CommunityUndoReport says "Undo report"
+// in the language of msgs.
+func (msgs Messages) CommunityUndoReport() string {
+	return Catalog.Format(msgs.locale, "communityUndoReport", nil)
+}
+
+// CommunityAdd says "Add photo"
+// in the language the app shows.
+func CommunityAdd() string {
+	return Catalog.Say("communityAdd", nil)
+}
+
+// CommunityAdd says "Add photo"
+// in the language of msgs.
+func (msgs Messages) CommunityAdd() string {
+	return Catalog.Format(msgs.locale, "communityAdd", nil)
+}
+
+// CommunityUpload says "Upload"
+// in the language the app shows.
+func CommunityUpload() string {
+	return Catalog.Say("communityUpload", nil)
+}
+
+// CommunityUpload says "Upload"
+// in the language of msgs.
+func (msgs Messages) CommunityUpload() string {
+	return Catalog.Format(msgs.locale, "communityUpload", nil)
+}
+
+// CommunityChoose says "Choose photo…"
+// in the language the app shows.
+func CommunityChoose() string {
+	return Catalog.Say("communityChoose", nil)
+}
+
+// CommunityChoose says "Choose photo…"
+// in the language of msgs.
+func (msgs Messages) CommunityChoose() string {
+	return Catalog.Format(msgs.locale, "communityChoose", nil)
+}
+
+// CommunityDrop says "Drop or paste a photo here"
+// in the language the app shows.
+func CommunityDrop() string {
+	return Catalog.Say("communityDrop", nil)
+}
+
+// CommunityDrop says "Drop or paste a photo here"
+// in the language of msgs.
+func (msgs Messages) CommunityDrop() string {
+	return Catalog.Format(msgs.locale, "communityDrop", nil)
+}
+
+// CommunityFormats says "JPEG, PNG, WebP, HEIC, HEIF or AVIF · Up to 50 MB"
+// in the language the app shows.
+func CommunityFormats() string {
+	return Catalog.Say("communityFormats", nil)
+}
+
+// CommunityFormats says "JPEG, PNG, WebP, HEIC, HEIF or AVIF · Up to 50 MB"
+// in the language of msgs.
+func (msgs Messages) CommunityFormats() string {
+	return Catalog.Format(msgs.locale, "communityFormats", nil)
+}
+
+// CommunityPreview says "Preview available after upload"
+// in the language the app shows.
+func CommunityPreview() string {
+	return Catalog.Say("communityPreview", nil)
+}
+
+// CommunityPreview says "Preview available after upload"
+// in the language of msgs.
+func (msgs Messages) CommunityPreview() string {
+	return Catalog.Format(msgs.locale, "communityPreview", nil)
+}
+
+// CommunityBlocked says "You blocked {nick}."
+// in the language the app shows.
+func CommunityBlocked(nick string) string {
+	return Catalog.Say("communityBlocked", map[string]any{"nick": nick})
+}
+
+// CommunityBlocked says "You blocked {nick}."
+// in the language of msgs.
+func (msgs Messages) CommunityBlocked(nick string) string {
+	return Catalog.Format(msgs.locale, "communityBlocked", map[string]any{"nick": nick})
+}
+
+// CommunityImageFailed says "Could not load this photo."
+// in the language the app shows.
+func CommunityImageFailed() string {
+	return Catalog.Say("communityImageFailed", nil)
+}
+
+// CommunityImageFailed says "Could not load this photo."
+// in the language of msgs.
+func (msgs Messages) CommunityImageFailed() string {
+	return Catalog.Format(msgs.locale, "communityImageFailed", nil)
+}
+
+// CommunityOneLine says "Use one line of up to 140 characters."
+// in the language the app shows.
+func CommunityOneLine() string {
+	return Catalog.Say("communityOneLine", nil)
+}
+
+// CommunityOneLine says "Use one line of up to 140 characters."
+// in the language of msgs.
+func (msgs Messages) CommunityOneLine() string {
+	return Catalog.Format(msgs.locale, "communityOneLine", nil)
+}
+
 // TabEvents says "Events"
 // in the language the app shows.
 //

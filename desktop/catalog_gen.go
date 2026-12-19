@@ -3335,13 +3335,13 @@ func (msgs Messages) CommunityJoin() string {
 	return Catalog.Format(msgs.locale, "communityJoin", nil)
 }
 
-// CommunityWelcome says "Share photos and leave comments for other music lovers."
+// CommunityWelcome says "Communicate with the community."
 // in the language the app shows.
 func CommunityWelcome() string {
 	return Catalog.Say("communityWelcome", nil)
 }
 
-// CommunityWelcome says "Share photos and leave comments for other music lovers."
+// CommunityWelcome says "Communicate with the community."
 // in the language of msgs.
 func (msgs Messages) CommunityWelcome() string {
 	return Catalog.Format(msgs.locale, "communityWelcome", nil)

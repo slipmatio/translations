@@ -42,5 +42,6 @@
     "chatLatest": "Uusimpiin",
     "communityWelcome": "Viesti yhteisön kesken.",
     "communitySetup": "Lisää Slipmat-profiiliisi kuva ja kaupunki, niin pääset mukaan!",
-    "communitySetupLink": "Viimeistele profiilisi Slipmatissa"
+    "communitySetupLink": "Viimeistele profiilisi Slipmatissa",
+    "communityNoActivity": "Täällä on vielä hiljaista"
 }

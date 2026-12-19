@@ -11,9 +11,8 @@ import (
 //go:embed *.json
 var files embed.FS
 
-// Catalog holds the messages in en, the source language, and no other
-// language. It is registered with package i18n, which makes its languages
-// the app's.
+// Catalog holds the messages in en, the source language, and fi. It is
+// registered with package i18n, which makes its languages the app's.
 var Catalog *i18n.Catalog
 
 func init() {
@@ -1410,6 +1409,78 @@ func ChatSavePhotoFailed(error string) string {
 // in the language of msgs.
 func (msgs Messages) ChatSavePhotoFailed(error string) string {
 	return Catalog.Format(msgs.locale, "chatSavePhotoFailed", map[string]any{"error": error})
+}
+
+// ChatBack says "Back"
+// in the language the app shows.
+func ChatBack() string {
+	return Catalog.Say("chatBack", nil)
+}
+
+// ChatBack says "Back"
+// in the language of msgs.
+func (msgs Messages) ChatBack() string {
+	return Catalog.Format(msgs.locale, "chatBack", nil)
+}
+
+// ChatFirstUnread says "First unread"
+// in the language the app shows.
+func ChatFirstUnread() string {
+	return Catalog.Say("chatFirstUnread", nil)
+}
+
+// ChatFirstUnread says "First unread"
+// in the language of msgs.
+func (msgs Messages) ChatFirstUnread() string {
+	return Catalog.Format(msgs.locale, "chatFirstUnread", nil)
+}
+
+// ChatLatest says "Latest"
+// in the language the app shows.
+func ChatLatest() string {
+	return Catalog.Say("chatLatest", nil)
+}
+
+// ChatLatest says "Latest"
+// in the language of msgs.
+func (msgs Messages) ChatLatest() string {
+	return Catalog.Format(msgs.locale, "chatLatest", nil)
+}
+
+// ChatMarkAsRead says "Mark as read"
+// in the language the app shows.
+func ChatMarkAsRead() string {
+	return Catalog.Say("chatMarkAsRead", nil)
+}
+
+// ChatMarkAsRead says "Mark as read"
+// in the language of msgs.
+func (msgs Messages) ChatMarkAsRead() string {
+	return Catalog.Format(msgs.locale, "chatMarkAsRead", nil)
+}
+
+// ChatNewMessages says "New messages"
+// in the language the app shows.
+func ChatNewMessages() string {
+	return Catalog.Say("chatNewMessages", nil)
+}
+
+// ChatNewMessages says "New messages"
+// in the language of msgs.
+func (msgs Messages) ChatNewMessages() string {
+	return Catalog.Format(msgs.locale, "chatNewMessages", nil)
+}
+
+// ChatNextMention says "Next mention"
+// in the language the app shows.
+func ChatNextMention() string {
+	return Catalog.Say("chatNextMention", nil)
+}
+
+// ChatNextMention says "Next mention"
+// in the language of msgs.
+func (msgs Messages) ChatNextMention() string {
+	return Catalog.Format(msgs.locale, "chatNextMention", nil)
 }
 
 // ChatSearch says "Search channels"

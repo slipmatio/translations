@@ -347,5 +347,6 @@
     "chat.firstUnread": "Ensimmäinen lukematon",
     "chat.newMessages": "Uudet viestit",
     "chat.nextMention": "Seuraava maininta",
-    "Mark as read": "Merkitse luetuksi"
+    "Mark as read": "Merkitse luetuksi",
+    "chat.latest": "Uusimpiin"
 }

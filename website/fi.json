@@ -343,5 +343,9 @@
     "Money tight? Sharing this event with a friend is a free way to support the artist.": "Tiukka budjetti? Jakamalla striimin voit tukea artistia ilmaiseksi.",
     "I don’t want to support the artist. I want to listen for free.": "En halua tukea artistia. Haluan kuunnella ilmaiseksi.",
     "Thank you for choosing to support {{artist}}. That means more than you know.": "Kiitos, että päätit tukea toimintaa. {{artist}} arvostaa tukeasi enemmän kuin arvaatkaan!",
-    "{{brand}} ending in {{lastFour}}": "{{brand}}, loppunumerot {{lastFour}}"
+    "{{brand}} ending in {{lastFour}}": "{{brand}}, loppunumerot {{lastFour}}",
+    "chat.firstUnread": "Ensimmäinen lukematon",
+    "chat.newMessages": "Uudet viestit",
+    "chat.nextMention": "Seuraava maininta",
+    "Mark as read": "Merkitse luetuksi"
 }

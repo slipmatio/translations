@@ -46,5 +46,6 @@
     "communityNoActivity": "Täällä on vielä hiljaista",
     "communityNoComments": "Ei vielä kommentteja",
     "communityPhotoGone": "Tämä kuva ei ole enää täällä.",
-    "communityPeople": "Ihmiset"
+    "communityPeople": "Ihmiset",
+    "communityImageFailed": "Kuva ei latautunut."
 }

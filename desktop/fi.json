@@ -38,5 +38,6 @@
     "communityFormats": "JPEG, PNG, WebP, HEIC, HEIF tai AVIF · Enintään 50 Mt",
     "communityPreview": "Esikatselu näkyy latauksen jälkeen",
     "communityBlocked": "Estit käyttäjän {nick}.",
-    "communityOneLine": "Kirjoita yhdelle riville, enintään 140 merkkiä."
+    "communityOneLine": "Kirjoita yhdelle riville, enintään 140 merkkiä.",
+    "chatLatest": "Uusimpiin"
 }

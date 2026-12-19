@@ -39,5 +39,6 @@
     "communityPreview": "Esikatselu näkyy latauksen jälkeen",
     "communityBlocked": "Estit käyttäjän {nick}.",
     "communityOneLine": "Kirjoita yhdelle riville, enintään 140 merkkiä.",
-    "chatLatest": "Uusimpiin"
+    "chatLatest": "Uusimpiin",
+    "communityWelcome": "Jaa ja kommentoi muiden jakamia kuvia."
 }

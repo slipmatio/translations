@@ -551,5 +551,6 @@
     "Your username could not be saved. Please try again.": "Käyttäjänimen tallennus ei onnistunut. Yritä uudelleen.",
     "chat.chat": "Chat",
     "calls.callIn": "Soita artistille",
-    "calls.guestCall": "Vieraspuhelu"
+    "calls.guestCall": "Vieraspuhelu",
+    "calls.onTheLine": "Linjalla"
 }

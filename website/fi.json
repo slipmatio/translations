@@ -546,5 +546,6 @@
     "event.maybeCount_one": "{{count}} ehkä",
     "event.maybeCount_other": "{{count}} ehkä",
     "event.responseCount_one": "{{count}} vastaus",
-    "event.responseCount_other": "{{count}} vastausta"
+    "event.responseCount_other": "{{count}} vastausta",
+    "Enter a username between 2 and 150 characters.": "Anna käyttäjänimi, jossa on 2–150 merkkiä."
 }

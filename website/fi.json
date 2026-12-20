@@ -547,5 +547,6 @@
     "event.maybeCount_other": "{{count}} ehkä",
     "event.responseCount_one": "{{count}} vastaus",
     "event.responseCount_other": "{{count}} vastausta",
-    "Enter a username between 2 and 150 characters.": "Anna käyttäjänimi, jossa on 2–150 merkkiä."
+    "Enter a username between 2 and 150 characters.": "Anna käyttäjänimi, jossa on 2–150 merkkiä.",
+    "Your username could not be saved. Please try again.": "Käyttäjänimen tallennus ei onnistunut. Yritä uudelleen."
 }

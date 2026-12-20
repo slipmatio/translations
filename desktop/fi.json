@@ -47,5 +47,318 @@
     "communityNoComments": "Ei vielä kommentteja",
     "communityPhotoGone": "Tämä kuva ei ole enää täällä.",
     "communityPeople": "Ihmiset",
-    "communityImageFailed": "Kuva ei latautunut."
+    "communityImageFailed": "Kuva ei latautunut.",
+    "commonCancel": "Peruuta",
+    "commonClose": "Sulje",
+    "commonCopied": "Kopioitu",
+    "commonSending": "Lähetetään…",
+    "commonTryAgain": "Yritä uudelleen",
+    "chatAttachPhoto": "Liitä kuva",
+    "chatBlock": "Estä",
+    "@chatBlock": {
+        "description": "The button that blocks a person: the user no longer sees their messages."
+    },
+    "chatBlockQuestion": "Estetäänkö {name}?",
+    "chatBlockFailed": "Käyttäjän {name} estäminen epäonnistui. {error}",
+    "chatCancelSending": "Peruuta lähetys",
+    "chatCancelSendingPhoto": "Peruuta lähetys",
+    "@chatCancelSendingPhoto": {
+        "description": "The button on a photo that the app is sending."
+    },
+    "chatCaptionPlaceholder": "Lisää kuvateksti",
+    "chatConnecting": "Yhdistetään…",
+    "chatCopyImage": "Kopioi kuva",
+    "chatCopySelectedText": "Kopioi valittu teksti",
+    "chatCopyText": "Kopioi teksti",
+    "chatCopyPhotoFailed": "Kuvan kopiointi epäonnistui. {error}",
+    "chatDelete": "Poista",
+    "@chatDelete": {
+        "description": "Deletes a message."
+    },
+    "chatDeleteMenu": "Poista…",
+    "@chatDeleteMenu": {
+        "description": "The menu item that asks whether to delete the user's own message."
+    },
+    "chatDeleteQuestion": "Poistetaanko viesti?",
+    "chatDeleteFailed": "Viestin poistaminen epäonnistui. {error}",
+    "chatDropPhoto": "Pudota kuva tähän",
+    "chatImageFormat": "Kuvamuotoa ei tueta.",
+    "chatInfoAdmin": "ylläpitäjä",
+    "@chatInfoAdmin": {
+        "description": "Next to a channel member who is an admin of the channel."
+    },
+    "chatInfoBlockUser": "Estä käyttäjä",
+    "chatInfoChannel": "Kanavan tiedot",
+    "chatInfoCommunityProfile": "Yhteisöprofiili",
+    "chatInfoLeave": "Poistu kanavalta",
+    "chatInfoLink": "Linkki",
+    "@chatInfoLink": {
+        "description": "The label of the web address of a channel."
+    },
+    "chatInfoMembersHeading": "{count, plural, one {# jäsen} other {# jäsentä}}",
+    "chatInfoNotifications": "Ilmoitukset",
+    "@chatInfoNotifications": {
+        "description": "The switch that turns on notifications for one chat."
+    },
+    "chatInfoTopic": "Aihe",
+    "@chatInfoTopic": {
+        "description": "The label of the topic of a channel."
+    },
+    "chatInfoUnblockUser": "Poista käyttäjän esto",
+    "chatInfoUser": "Käyttäjän tiedot",
+    "chatInfoUsername": "Käyttäjänimi",
+    "chatLastSeenOn": "nähty viimeksi {date}",
+    "chatLastSeenRecently": "nähty äskettäin",
+    "chatLastSeenToday": "nähty viimeksi tänään klo {time}",
+    "chatLastSeenYesterday": "nähty viimeksi eilen klo {time}",
+    "chatLeave": "Poistu",
+    "@chatLeave": {
+        "description": "The button that confirms that the user leaves a channel."
+    },
+    "chatLeaveQuestion": "Poistutaanko kanavalta {channel}?",
+    "chatLeaveFailed": "Kanavalta {channel} poistuminen epäonnistui. {error}",
+    "chatLoadingMessages": "Ladataan viestejä…",
+    "chatMentionMembers": "Jäsenet",
+    "@chatMentionMembers": {
+        "description": "What screen readers say about the list of members to mention."
+    },
+    "chatMessagePlaceholder": "Kirjoita viesti...",
+    "chatMessageShort": "Viesti",
+    "@chatMessageShort": {
+        "description": "The placeholder of a narrow message field."
+    },
+    "chatMembers": "{count, plural, one {# jäsen} other {# jäsentä}}",
+    "chatMuted": "Mykistetty",
+    "@chatMuted": {
+        "description": "What screen readers say about the icon of a muted chat."
+    },
+    "chatNoMessages": "Ei vielä viestejä",
+    "chatOnlyPhotos": "Vain kuvia voi lähettää.",
+    "chatPhoto": "Kuva",
+    "chatPhotoFiles": "Kuvat",
+    "@chatPhotoFiles": {
+        "description": "The name of the file type in the dialog that chooses a photo."
+    },
+    "chatPhotoTooBig": "Kuva voi olla enintään 50 Mt.",
+    "chatPin": "Kiinnitä",
+    "@chatPin": {
+        "description": "The menu item that keeps a chat at the top of the chat list."
+    },
+    "chatPinned": "Kiinnitetty",
+    "@chatPinned": {
+        "description": "What screen readers say about the icon of a pinned chat."
+    },
+    "chatUnpin": "Irrota",
+    "chatPreviewDraft": "Luonnos: {text}",
+    "chatPreviewFrom": "{name}: {text}",
+    "@chatPreviewFrom": {
+        "description": "The last message of a chat in the chat list, after the name of its sender."
+    },
+    "chatPreviewOwn": "Sinä: {text}",
+    "@chatPreviewOwn": {
+        "description": "The last message of a chat in the chat list, when the user sent it."
+    },
+    "chatPreviewOriginalLink": "Alkuperäinen linkki",
+    "chatPreviewCommunity": "Slipmat-yhteisö",
+    "@chatPreviewCommunity": {
+        "description": "The site of a link to a community profile on Slipmat."
+    },
+    "chatPreviewWebsite": "Verkkosivusto",
+    "@chatPreviewWebsite": {
+        "description": "The name of an artist's own website among links to music services."
+    },
+    "chatProfileCommunity": "Yhteisö",
+    "@chatProfileCommunity": {
+        "description": "The label of the link to a person's community profile on Slipmat."
+    },
+    "chatProfileJoined": "Liittyi",
+    "@chatProfileJoined": {
+        "description": "The label of the month when a person joined Slipmat."
+    },
+    "chatProfileLocalTime": "Paikallinen aika",
+    "@chatProfileLocalTime": {
+        "description": "The label of the time where a person lives."
+    },
+    "chatProfileLocation": "Sijainti",
+    "chatProfileMessage": "Lähetä viesti",
+    "@chatProfileMessage": {
+        "description": "The button that opens direct messages with a person."
+    },
+    "chatProfileOpenCommunity": "Avaa yhteisöprofiili",
+    "chatProfileView": "Näytä profiili",
+    "chatReconnecting": "Yhdistetään uudelleen…",
+    "chatRemovePhoto": "Poista kuva",
+    "chatReport": "Ilmoita",
+    "@chatReport": {
+        "description": "The button that sends a message to the Slipmat moderators."
+    },
+    "chatReportMenu": "Ilmoita…",
+    "chatReportQuestion": "Ilmoitetaanko viestistä?",
+    "chatReportDetail": "Slipmatin moderaattorit tarkistavat sen.",
+    "chatReported": "Viestistä ilmoitettu",
+    "chatReportFailed": "Viestistä ilmoittaminen epäonnistui. {error}",
+    "chatRetry": "Yritä uudelleen",
+    "@chatRetry": {
+        "description": "Sends a message again after it failed."
+    },
+    "chatSaveImageAs": "Tallenna kuva nimellä…",
+    "chatSavePhotoFailed": "Kuvan tallentaminen epäonnistui. {error}",
+    "chatSearch": "Hae kanavia",
+    "chatSendMessage": "Lähetä viesti",
+    "chatSendMessageTooltip": "Lähetä viesti (Enter)",
+    "chatUnblock": "Poista esto",
+    "chatUnblockFailed": "Eston poistaminen epäonnistui. {error}",
+    "chatUnknownCommand": "Tuntematon komento: {command}",
+    "chatUnknownPerson": "Tuntematon",
+    "@chatUnknownPerson": {
+        "description": "The name of a person whose name the app does not know."
+    },
+    "chatViewPhoto": "Näytä kuva",
+    "authSigningOut": "Kirjaudutaan ulos…",
+    "eventsRsvpMaybe": "Ehkä",
+    "@eventsRsvpMaybe": {
+        "description": "An RSVP answer: the user may come to the event."
+    },
+    "eventsStartsToday": "tänään {time}",
+    "@eventsStartsToday": {
+        "description": "When an event starts, after \"Upcoming:\"."
+    },
+    "eventsStartsTomorrow": "huomenna {time}",
+    "@eventsStartsTomorrow": {
+        "description": "When an event starts, after \"Upcoming:\"."
+    },
+    "eventsStartsInDays": "{days, plural, one {# päivän päästä} other {# päivän päästä}}",
+    "@eventsStartsInDays": {
+        "description": "When an event starts, after \"Upcoming:\"."
+    },
+    "eventsTicketRequired": "Vaatii lipun",
+    "linkCopy": "Kopioi linkki",
+    "linkOpen": "Avaa linkki",
+    "linkOpenInBrowser": "Avaa selaimessa",
+    "linkBrowserFailed": "Selaimen avaaminen epäonnistui.",
+    "menuSettings": "Asetukset…",
+    "requestsAllSongs": "Kaikki kappaleet",
+    "requestsAlreadyQueued": "Tämä on jo jonossa.",
+    "requestsAlreadyYours": "Olet jo toivonut tätä.",
+    "requestsArtists": "Esittäjät",
+    "@requestsArtists": {
+        "description": "The heading of the list of artists whose songs the user can request."
+    },
+    "requestsBrowse": "Selaa",
+    "@requestsBrowse": {
+        "description": "The tab that shows the songs that the user can request."
+    },
+    "requestsBrowseSongs": "Selaa kappaleita",
+    "requestsClosed": "Toiveet on suljettu",
+    "requestsFileTooBig": "Tiedosto on liian suuri. Raja on 100 Mt.",
+    "requestsFileType": "Valitse MP3-, WAV- tai M4A-tiedosto.",
+    "requestsLoadingQueue": "Ladataan jonoa…",
+    "requestsLeft": "{count, plural, one {# toive jäljellä} other {# toivetta jäljellä}}",
+    "requestsShoutoutsLeft": "{count, plural, one {# ääniviesti jäljellä} other {# ääniviestiä jäljellä}}",
+    "requestsSongCount": "{count, plural, one {# kappale} other {# kappaletta}}",
+    "requestsMessageHint": "Vain artisti voi lukea viestisi.",
+    "requestsMessageLabel": "Viesti artistille (vapaaehtoinen)",
+    "requestsQueue": "Jono",
+    "@requestsQueue": {
+        "description": "The tab that shows the requests that listeners sent."
+    },
+    "requestsQueueEmpty": "Jono on tyhjä",
+    "requestsQueueTitle": "Toivejono",
+    "requestsRefresh": "Päivitä jono",
+    "requestsRemoveFile": "Poista",
+    "@requestsRemoveFile": {
+        "description": "The button that removes the attached song file from a request."
+    },
+    "requestsRemoveVote": "Poista ääni",
+    "requestsRequested": "Toivottu",
+    "@requestsRequested": {
+        "description": "Next to a song that the user requested."
+    },
+    "requestsRequests": "Toiveet",
+    "@requestsRequests": {
+        "description": "The button and the window of the song requests of an event."
+    },
+    "requestsSend": "Lähetä toive",
+    "requestsSendShoutout": "Lähetä ääniviesti",
+    "requestsSendShoutoutButton": "Lähetä ääniviesti",
+    "requestsSent": "Toive lähetetty",
+    "requestsShoutout": "Ääniviesti",
+    "@requestsShoutout": {
+        "description": "A message that the artist can share with everyone listening."
+    },
+    "requestsShoutouts": "Ääniviestit",
+    "@requestsShoutouts": {
+        "description": "The button and the window of the shout-outs of an event that takes only shout-outs."
+    },
+    "requestsShoutoutSent": "Ääniviesti lähetetty",
+    "requestsYourShoutouts": "Ääniviestisi",
+    "requestsSongs": "Kappaleet",
+    "@requestsSongs": {
+        "description": "The heading of the songs that match the search."
+    },
+    "requestsStatusPlayed": "Soitettu",
+    "requestsStatusQueued": "Tulossa",
+    "requestsStatusUnavailable": "Ei saatavilla",
+    "requestsVoteAdded": "Ääni lisätty",
+    "requestsVoteRemoved": "Ääni poistettu",
+    "requestsVoted": "Äänestetty",
+    "@requestsVoted": {
+        "description": "Next to a song that the user voted for."
+    },
+    "requestsYou": "Sinä",
+    "@requestsYou": {
+        "description": "Who made a request, when the user made it."
+    },
+    "requestsListener": "Kuulija",
+    "@requestsListener": {
+        "description": "Who made a request, when the app does not know their name."
+    },
+    "requestsWindowTitle": "{requests} · {event}",
+    "@requestsWindowTitle": {
+        "description": "The title of the requests window. requests is Requests or Shout-outs."
+    },
+    "settingsBlockedUsers": "Estetyt käyttäjät",
+    "settingsNoBlockedUsers": "Ei estettyjä käyttäjiä",
+    "settingsNotifications": "Ilmoitukset",
+    "@settingsNotifications": {
+        "description": "The heading of the notification settings."
+    },
+    "settingsShowImages": "Näytä kuvat",
+    "settingsShowLinkPreviews": "Näytä linkkien esikatselut",
+    "settingsShowNotifications": "Näytä ilmoitukset",
+    "settingsPlaySounds": "Toista äänet tällä laitteella",
+    "settingsSignOut": "Kirjaudu ulos",
+    "settingsTitle": "Asetukset",
+    "@settingsTitle": {
+        "description": "The title of the settings window."
+    },
+    "tabChatCount": "Lukemattomat viestit",
+    "tabCount": "{label}: {count}",
+    "@tabCount": {
+        "description": "What screen readers say about a tab with a count, such as \"Unread messages: 3\".",
+        "placeholders": {
+            "label": {
+                "type": "String"
+            },
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "timeHoursMinutes": "{hours} h {minutes} min",
+    "@timeHoursMinutes": {
+        "description": "How long a live event has run. Minutes always have two digits, as \"1 h 05 min\"."
+    },
+    "timeMinutes": "{minutes} min",
+    "@timeMinutes": {
+        "description": "How long a live event has run, under one hour."
+    },
+    "timeStartsAt": "Alkaa klo {time}",
+    "timeToday": "Tänään",
+    "timeTomorrow": "Huomenna",
+    "timeYesterday": "Eilen",
+    "updateButton": "Päivitä",
+    "@updateButton": {
+        "description": "The button that installs a new version of the app."
+    }
 }

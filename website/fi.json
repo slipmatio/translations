@@ -553,5 +553,6 @@
     "calls.callIn": "Soita artistille",
     "calls.guestCall": "Vieraspuhelu",
     "calls.onTheLine": "Linjalla",
-    "chat.copyText": "Kopioi teksti"
+    "chat.copyText": "Kopioi teksti",
+    "chat.flag": "Ilmianna"
 }

@@ -939,5 +939,6 @@
     "notifications.bellUnread_one": "Notifications, {{count}} unread",
     "notifications.bellUnread_other": "Notifications, {{count}} unread",
     "notifications.markedRead_one": "Marked {{count}} notification as read",
-    "notifications.markedRead_other": "Marked {{count}} notifications as read"
+    "notifications.markedRead_other": "Marked {{count}} notifications as read",
+    "chat.copyText": "Copy text"
 }

@@ -552,5 +552,6 @@
     "chat.chat": "Chat",
     "calls.callIn": "Soita artistille",
     "calls.guestCall": "Vieraspuhelu",
-    "calls.onTheLine": "Linjalla"
+    "calls.onTheLine": "Linjalla",
+    "chat.copyText": "Kopioi teksti"
 }

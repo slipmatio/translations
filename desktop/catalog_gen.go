@@ -31,6 +31,330 @@ type Messages struct{ locale string }
 // source language.
 func In(locale string) Messages { return Messages{locale} }
 
+// AudioPlayer says "Audio Player"
+// in the language the app shows.
+func AudioPlayer() string {
+	return Catalog.Say("audioPlayer", nil)
+}
+
+// AudioPlayer says "Audio Player"
+// in the language of msgs.
+func (msgs Messages) AudioPlayer() string {
+	return Catalog.Format(msgs.locale, "audioPlayer", nil)
+}
+
+// AudioShow says "Show audio player"
+// in the language the app shows.
+func AudioShow() string {
+	return Catalog.Say("audioShow", nil)
+}
+
+// AudioShow says "Show audio player"
+// in the language of msgs.
+func (msgs Messages) AudioShow() string {
+	return Catalog.Format(msgs.locale, "audioShow", nil)
+}
+
+// AudioKey says "DI.FM listen key"
+// in the language the app shows.
+func AudioKey() string {
+	return Catalog.Say("audioKey", nil)
+}
+
+// AudioKey says "DI.FM listen key"
+// in the language of msgs.
+func (msgs Messages) AudioKey() string {
+	return Catalog.Format(msgs.locale, "audioKey", nil)
+}
+
+// AudioOptional says "Optional"
+// in the language the app shows.
+func AudioOptional() string {
+	return Catalog.Say("audioOptional", nil)
+}
+
+// AudioOptional says "Optional"
+// in the language of msgs.
+func (msgs Messages) AudioOptional() string {
+	return Catalog.Format(msgs.locale, "audioOptional", nil)
+}
+
+// AudioSave says "Save"
+// in the language the app shows.
+func AudioSave() string {
+	return Catalog.Say("audioSave", nil)
+}
+
+// AudioSave says "Save"
+// in the language of msgs.
+func (msgs Messages) AudioSave() string {
+	return Catalog.Format(msgs.locale, "audioSave", nil)
+}
+
+// AudioKeyFailed says "Could not access the DI.FM key in the system credential store."
+// in the language the app shows.
+func AudioKeyFailed() string {
+	return Catalog.Say("audioKeyFailed", nil)
+}
+
+// AudioKeyFailed says "Could not access the DI.FM key in the system credential store."
+// in the language of msgs.
+func (msgs Messages) AudioKeyFailed() string {
+	return Catalog.Format(msgs.locale, "audioKeyFailed", nil)
+}
+
+// AudioOpen says "Open playlist…"
+// in the language the app shows.
+func AudioOpen() string {
+	return Catalog.Say("audioOpen", nil)
+}
+
+// AudioOpen says "Open playlist…"
+// in the language of msgs.
+func (msgs Messages) AudioOpen() string {
+	return Catalog.Format(msgs.locale, "audioOpen", nil)
+}
+
+// AudioPlaylist says "Playlist"
+// in the language the app shows.
+func AudioPlaylist() string {
+	return Catalog.Say("audioPlaylist", nil)
+}
+
+// AudioPlaylist says "Playlist"
+// in the language of msgs.
+func (msgs Messages) AudioPlaylist() string {
+	return Catalog.Format(msgs.locale, "audioPlaylist", nil)
+}
+
+// AudioURL says "Playlist or stream URL"
+// in the language the app shows.
+func AudioURL() string {
+	return Catalog.Say("audioURL", nil)
+}
+
+// AudioURL says "Playlist or stream URL"
+// in the language of msgs.
+func (msgs Messages) AudioURL() string {
+	return Catalog.Format(msgs.locale, "audioURL", nil)
+}
+
+// AudioLoad says "Load"
+// in the language the app shows.
+func AudioLoad() string {
+	return Catalog.Say("audioLoad", nil)
+}
+
+// AudioLoad says "Load"
+// in the language of msgs.
+func (msgs Messages) AudioLoad() string {
+	return Catalog.Format(msgs.locale, "audioLoad", nil)
+}
+
+// AudioLoading says "Loading…"
+// in the language the app shows.
+func AudioLoading() string {
+	return Catalog.Say("audioLoading", nil)
+}
+
+// AudioLoading says "Loading…"
+// in the language of msgs.
+func (msgs Messages) AudioLoading() string {
+	return Catalog.Format(msgs.locale, "audioLoading", nil)
+}
+
+// AudioEmpty says "Open a playlist"
+// in the language the app shows.
+func AudioEmpty() string {
+	return Catalog.Say("audioEmpty", nil)
+}
+
+// AudioEmpty says "Open a playlist"
+// in the language of msgs.
+func (msgs Messages) AudioEmpty() string {
+	return Catalog.Format(msgs.locale, "audioEmpty", nil)
+}
+
+// AudioHint says "Choose a PLS or M3U file, or paste a playlist URL."
+// in the language the app shows.
+func AudioHint() string {
+	return Catalog.Say("audioHint", nil)
+}
+
+// AudioHint says "Choose a PLS or M3U file, or paste a playlist URL."
+// in the language of msgs.
+func (msgs Messages) AudioHint() string {
+	return Catalog.Format(msgs.locale, "audioHint", nil)
+}
+
+// AudioLoadFailed says "Could not read the playlist. Check the URL or choose a PLS or M3U file."
+// in the language the app shows.
+func AudioLoadFailed() string {
+	return Catalog.Say("audioLoadFailed", nil)
+}
+
+// AudioLoadFailed says "Could not read the playlist. Check the URL or choose a PLS or M3U file."
+// in the language of msgs.
+func (msgs Messages) AudioLoadFailed() string {
+	return Catalog.Format(msgs.locale, "audioLoadFailed", nil)
+}
+
+// AudioPlayFailed says "Could not play this stream. Check the address and your connection."
+// in the language the app shows.
+func AudioPlayFailed() string {
+	return Catalog.Say("audioPlayFailed", nil)
+}
+
+// AudioPlayFailed says "Could not play this stream. Check the address and your connection."
+// in the language of msgs.
+func (msgs Messages) AudioPlayFailed() string {
+	return Catalog.Format(msgs.locale, "audioPlayFailed", nil)
+}
+
+// AudioConnecting says "Connecting…"
+// in the language the app shows.
+func AudioConnecting() string {
+	return Catalog.Say("audioConnecting", nil)
+}
+
+// AudioConnecting says "Connecting…"
+// in the language of msgs.
+func (msgs Messages) AudioConnecting() string {
+	return Catalog.Format(msgs.locale, "audioConnecting", nil)
+}
+
+// AudioPlay says "Play"
+// in the language the app shows.
+func AudioPlay() string {
+	return Catalog.Say("audioPlay", nil)
+}
+
+// AudioPlay says "Play"
+// in the language of msgs.
+func (msgs Messages) AudioPlay() string {
+	return Catalog.Format(msgs.locale, "audioPlay", nil)
+}
+
+// AudioStop says "Stop"
+// in the language the app shows.
+func AudioStop() string {
+	return Catalog.Say("audioStop", nil)
+}
+
+// AudioStop says "Stop"
+// in the language of msgs.
+func (msgs Messages) AudioStop() string {
+	return Catalog.Format(msgs.locale, "audioStop", nil)
+}
+
+// AudioPrevious says "Previous channel"
+// in the language the app shows.
+func AudioPrevious() string {
+	return Catalog.Say("audioPrevious", nil)
+}
+
+// AudioPrevious says "Previous channel"
+// in the language of msgs.
+func (msgs Messages) AudioPrevious() string {
+	return Catalog.Format(msgs.locale, "audioPrevious", nil)
+}
+
+// AudioNext says "Next channel"
+// in the language the app shows.
+func AudioNext() string {
+	return Catalog.Say("audioNext", nil)
+}
+
+// AudioNext says "Next channel"
+// in the language of msgs.
+func (msgs Messages) AudioNext() string {
+	return Catalog.Format(msgs.locale, "audioNext", nil)
+}
+
+// AudioVolume says "Volume"
+// in the language the app shows.
+func AudioVolume() string {
+	return Catalog.Say("audioVolume", nil)
+}
+
+// AudioVolume says "Volume"
+// in the language of msgs.
+func (msgs Messages) AudioVolume() string {
+	return Catalog.Format(msgs.locale, "audioVolume", nil)
+}
+
+// AudioMute says "Mute"
+// in the language the app shows.
+func AudioMute() string {
+	return Catalog.Say("audioMute", nil)
+}
+
+// AudioMute says "Mute"
+// in the language of msgs.
+func (msgs Messages) AudioMute() string {
+	return Catalog.Format(msgs.locale, "audioMute", nil)
+}
+
+// AudioUnmute says "Unmute"
+// in the language the app shows.
+func AudioUnmute() string {
+	return Catalog.Say("audioUnmute", nil)
+}
+
+// AudioUnmute says "Unmute"
+// in the language of msgs.
+func (msgs Messages) AudioUnmute() string {
+	return Catalog.Format(msgs.locale, "audioUnmute", nil)
+}
+
+// AudioLive says "Live"
+// in the language the app shows.
+func AudioLive() string {
+	return Catalog.Say("audioLive", nil)
+}
+
+// AudioLive says "Live"
+// in the language of msgs.
+func (msgs Messages) AudioLive() string {
+	return Catalog.Format(msgs.locale, "audioLive", nil)
+}
+
+// AudioChannels says "Channels"
+// in the language the app shows.
+func AudioChannels() string {
+	return Catalog.Say("audioChannels", nil)
+}
+
+// AudioChannels says "Channels"
+// in the language of msgs.
+func (msgs Messages) AudioChannels() string {
+	return Catalog.Format(msgs.locale, "audioChannels", nil)
+}
+
+// AudioReady says "Select a channel to play"
+// in the language the app shows.
+func AudioReady() string {
+	return Catalog.Say("audioReady", nil)
+}
+
+// AudioReady says "Select a channel to play"
+// in the language of msgs.
+func (msgs Messages) AudioReady() string {
+	return Catalog.Format(msgs.locale, "audioReady", nil)
+}
+
+// AudioKeyHint says "DI.FM sends the listen key over HTTP for some streams."
+// in the language the app shows.
+func AudioKeyHint() string {
+	return Catalog.Say("audioKeyHint", nil)
+}
+
+// AudioKeyHint says "DI.FM sends the listen key over HTTP for some streams."
+// in the language of msgs.
+func (msgs Messages) AudioKeyHint() string {
+	return Catalog.Format(msgs.locale, "audioKeyHint", nil)
+}
+
 // CommonCancel says "Cancel"
 // in the language the app shows.
 func CommonCancel() string {

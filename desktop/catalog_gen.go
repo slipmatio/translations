@@ -427,16 +427,80 @@ func (msgs Messages) CommonTryAgain() string {
 	return Catalog.Format(msgs.locale, "commonTryAgain", nil)
 }
 
-// ChatAttachPhoto says "Attach photo"
+// ChatAttachFile says "Attach a photo or an MP3"
 // in the language the app shows.
-func ChatAttachPhoto() string {
-	return Catalog.Say("chatAttachPhoto", nil)
+func ChatAttachFile() string {
+	return Catalog.Say("chatAttachFile", nil)
 }
 
-// ChatAttachPhoto says "Attach photo"
+// ChatAttachFile says "Attach a photo or an MP3"
 // in the language of msgs.
-func (msgs Messages) ChatAttachPhoto() string {
-	return Catalog.Format(msgs.locale, "chatAttachPhoto", nil)
+func (msgs Messages) ChatAttachFile() string {
+	return Catalog.Format(msgs.locale, "chatAttachFile", nil)
+}
+
+// ChatAudioDownload says "Download {name}"
+// in the language the app shows.
+func ChatAudioDownload(name string) string {
+	return Catalog.Say("chatAudioDownload", map[string]any{"name": name})
+}
+
+// ChatAudioDownload says "Download {name}"
+// in the language of msgs.
+func (msgs Messages) ChatAudioDownload(name string) string {
+	return Catalog.Format(msgs.locale, "chatAudioDownload", map[string]any{"name": name})
+}
+
+// ChatAudioFailed says "Could not play this file. Try again."
+// in the language the app shows.
+func ChatAudioFailed() string {
+	return Catalog.Say("chatAudioFailed", nil)
+}
+
+// ChatAudioFailed says "Could not play this file. Try again."
+// in the language of msgs.
+func (msgs Messages) ChatAudioFailed() string {
+	return Catalog.Format(msgs.locale, "chatAudioFailed", nil)
+}
+
+// ChatAudioPause says "Pause"
+// in the language the app shows.
+func ChatAudioPause() string {
+	return Catalog.Say("chatAudioPause", nil)
+}
+
+// ChatAudioPause says "Pause"
+// in the language of msgs.
+func (msgs Messages) ChatAudioPause() string {
+	return Catalog.Format(msgs.locale, "chatAudioPause", nil)
+}
+
+// ChatAudioPosition says "Position"
+// in the language the app shows.
+//
+// What screen readers say about the bar that seeks in an MP3.
+func ChatAudioPosition() string {
+	return Catalog.Say("chatAudioPosition", nil)
+}
+
+// ChatAudioPosition says "Position"
+// in the language of msgs.
+//
+// What screen readers say about the bar that seeks in an MP3.
+func (msgs Messages) ChatAudioPosition() string {
+	return Catalog.Format(msgs.locale, "chatAudioPosition", nil)
+}
+
+// ChatAudioTooBig says "An MP3 can be up to 20 MB."
+// in the language the app shows.
+func ChatAudioTooBig() string {
+	return Catalog.Say("chatAudioTooBig", nil)
+}
+
+// ChatAudioTooBig says "An MP3 can be up to 20 MB."
+// in the language of msgs.
+func (msgs Messages) ChatAudioTooBig() string {
+	return Catalog.Format(msgs.locale, "chatAudioTooBig", nil)
 }
 
 // ChatBlock says "Block"
@@ -506,7 +570,7 @@ func (msgs Messages) ChatCancelSending() string {
 // ChatCancelSendingPhoto says "Cancel sending"
 // in the language the app shows.
 //
-// The button on a photo that the app is sending.
+// The button on a photo or an MP3 that the app is sending.
 func ChatCancelSendingPhoto() string {
 	return Catalog.Say("chatCancelSendingPhoto", nil)
 }
@@ -514,7 +578,7 @@ func ChatCancelSendingPhoto() string {
 // ChatCancelSendingPhoto says "Cancel sending"
 // in the language of msgs.
 //
-// The button on a photo that the app is sending.
+// The button on a photo or an MP3 that the app is sending.
 func (msgs Messages) ChatCancelSendingPhoto() string {
 	return Catalog.Format(msgs.locale, "chatCancelSendingPhoto", nil)
 }
@@ -723,6 +787,18 @@ func (msgs Messages) ChatDirectMessage() string {
 	return Catalog.Format(msgs.locale, "chatDirectMessage", nil)
 }
 
+// ChatDownloadFileFailed says "Could not download {name}. Check your connection and try again."
+// in the language the app shows.
+func ChatDownloadFileFailed(name string) string {
+	return Catalog.Say("chatDownloadFileFailed", map[string]any{"name": name})
+}
+
+// ChatDownloadFileFailed says "Could not download {name}. Check your connection and try again."
+// in the language of msgs.
+func (msgs Messages) ChatDownloadFileFailed(name string) string {
+	return Catalog.Format(msgs.locale, "chatDownloadFileFailed", map[string]any{"name": name})
+}
+
 // ChatDownloadPhotoStatus says "Could not download the photo (HTTP {status})."
 // in the language the app shows.
 func ChatDownloadPhotoStatus(status string) string {
@@ -747,6 +823,18 @@ func (msgs Messages) ChatDownloadPhotoUnreachable() string {
 	return Catalog.Format(msgs.locale, "chatDownloadPhotoUnreachable", nil)
 }
 
+// ChatDropFile says "Drop a photo or an MP3 here"
+// in the language the app shows.
+func ChatDropFile() string {
+	return Catalog.Say("chatDropFile", nil)
+}
+
+// ChatDropFile says "Drop a photo or an MP3 here"
+// in the language of msgs.
+func (msgs Messages) ChatDropFile() string {
+	return Catalog.Format(msgs.locale, "chatDropFile", nil)
+}
+
 // ChatDropPhoto says "Drop photo here"
 // in the language the app shows.
 func ChatDropPhoto() string {
@@ -757,6 +845,22 @@ func ChatDropPhoto() string {
 // in the language of msgs.
 func (msgs Messages) ChatDropPhoto() string {
 	return Catalog.Format(msgs.locale, "chatDropPhoto", nil)
+}
+
+// ChatFiles says "Photos and MP3 files"
+// in the language the app shows.
+//
+// The name of the file types in the dialog that chooses a file to send.
+func ChatFiles() string {
+	return Catalog.Say("chatFiles", nil)
+}
+
+// ChatFiles says "Photos and MP3 files"
+// in the language of msgs.
+//
+// The name of the file types in the dialog that chooses a file to send.
+func (msgs Messages) ChatFiles() string {
+	return Catalog.Format(msgs.locale, "chatFiles", nil)
 }
 
 // ChatImageFormat says "Unsupported image format."
@@ -1255,16 +1359,16 @@ func (msgs Messages) ChatOnline() string {
 	return Catalog.Format(msgs.locale, "chatOnline", nil)
 }
 
-// ChatOnlyPhotos says "Only photos can be sent."
+// ChatOnlyPhotosAndMP3 says "Only photos and MP3 files can be sent."
 // in the language the app shows.
-func ChatOnlyPhotos() string {
-	return Catalog.Say("chatOnlyPhotos", nil)
+func ChatOnlyPhotosAndMP3() string {
+	return Catalog.Say("chatOnlyPhotosAndMP3", nil)
 }
 
-// ChatOnlyPhotos says "Only photos can be sent."
+// ChatOnlyPhotosAndMP3 says "Only photos and MP3 files can be sent."
 // in the language of msgs.
-func (msgs Messages) ChatOnlyPhotos() string {
-	return Catalog.Format(msgs.locale, "chatOnlyPhotos", nil)
+func (msgs Messages) ChatOnlyPhotosAndMP3() string {
+	return Catalog.Format(msgs.locale, "chatOnlyPhotosAndMP3", nil)
 }
 
 // ChatOpenDirectFailed says "Could not open direct messages. {error}"
@@ -1595,6 +1699,22 @@ func (msgs Messages) ChatPreviewWebsite() string {
 	return Catalog.Format(msgs.locale, "chatPreviewWebsite", nil)
 }
 
+// ChatProcessing says "Processing…"
+// in the language the app shows.
+//
+// Slipmat has the whole MP3 and stores it.
+func ChatProcessing() string {
+	return Catalog.Say("chatProcessing", nil)
+}
+
+// ChatProcessing says "Processing…"
+// in the language of msgs.
+//
+// Slipmat has the whole MP3 and stores it.
+func (msgs Messages) ChatProcessing() string {
+	return Catalog.Format(msgs.locale, "chatProcessing", nil)
+}
+
 // ChatReconnecting says "Reconnecting…"
 // in the language the app shows.
 func ChatReconnecting() string {
@@ -1605,6 +1725,18 @@ func ChatReconnecting() string {
 // in the language of msgs.
 func (msgs Messages) ChatReconnecting() string {
 	return Catalog.Format(msgs.locale, "chatReconnecting", nil)
+}
+
+// ChatRemoveMP3 says "Remove MP3"
+// in the language the app shows.
+func ChatRemoveMP3() string {
+	return Catalog.Say("chatRemoveMP3", nil)
+}
+
+// ChatRemoveMP3 says "Remove MP3"
+// in the language of msgs.
+func (msgs Messages) ChatRemoveMP3() string {
+	return Catalog.Format(msgs.locale, "chatRemoveMP3", nil)
 }
 
 // ChatRemovePhoto says "Remove photo"
@@ -1709,6 +1841,34 @@ func ChatRetry() string {
 // Sends a message again after it failed.
 func (msgs Messages) ChatRetry() string {
 	return Catalog.Format(msgs.locale, "chatRetry", nil)
+}
+
+// ChatSaveFileAs says "Save As…"
+// in the language the app shows.
+//
+// The menu item that saves the MP3 of a message.
+func ChatSaveFileAs() string {
+	return Catalog.Say("chatSaveFileAs", nil)
+}
+
+// ChatSaveFileAs says "Save As…"
+// in the language of msgs.
+//
+// The menu item that saves the MP3 of a message.
+func (msgs Messages) ChatSaveFileAs() string {
+	return Catalog.Format(msgs.locale, "chatSaveFileAs", nil)
+}
+
+// ChatSaveFileFailed says "Could not save {name}. {error}"
+// in the language the app shows.
+func ChatSaveFileFailed(name string, error string) string {
+	return Catalog.Say("chatSaveFileFailed", map[string]any{"name": name, "error": error})
+}
+
+// ChatSaveFileFailed says "Could not save {name}. {error}"
+// in the language of msgs.
+func (msgs Messages) ChatSaveFileFailed(name string, error string) string {
+	return Catalog.Format(msgs.locale, "chatSaveFileFailed", map[string]any{"name": name, "error": error})
 }
 
 // ChatSaveImageAs says "Save Image As…"
@@ -1965,6 +2125,18 @@ func ChatUnpin() string {
 // in the language of msgs.
 func (msgs Messages) ChatUnpin() string {
 	return Catalog.Format(msgs.locale, "chatUnpin", nil)
+}
+
+// ChatUploading says "Uploading… {percent}%"
+// in the language the app shows.
+func ChatUploading(percent string) string {
+	return Catalog.Say("chatUploading", map[string]any{"percent": percent})
+}
+
+// ChatUploading says "Uploading… {percent}%"
+// in the language of msgs.
+func (msgs Messages) ChatUploading(percent string) string {
+	return Catalog.Format(msgs.locale, "chatUploading", map[string]any{"percent": percent})
 }
 
 // ChatViewPhoto says "View photo"

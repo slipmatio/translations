@@ -32,7 +32,15 @@
   "commonDismiss": "Dismiss",
   "commonSending": "Sending…",
   "commonTryAgain": "Try again",
-  "chatAttachPhoto": "Attach photo",
+  "chatAttachFile": "Attach a photo or an MP3",
+  "chatAudioDownload": "Download {name}",
+  "chatAudioFailed": "Could not play this file. Try again.",
+  "chatAudioPause": "Pause",
+  "chatAudioPosition": "Position",
+  "@chatAudioPosition": {
+    "description": "What screen readers say about the bar that seeks in an MP3."
+  },
+  "chatAudioTooBig": "An MP3 can be up to 20 MB.",
   "chatBlock": "Block",
   "@chatBlock": {
     "description": "The button that blocks a person: the user no longer sees their messages."
@@ -43,7 +51,7 @@
   "chatCancelSending": "Cancel Sending",
   "chatCancelSendingPhoto": "Cancel sending",
   "@chatCancelSendingPhoto": {
-    "description": "The button on a photo that the app is sending."
+    "description": "The button on a photo or an MP3 that the app is sending."
   },
   "chatCaptionPlaceholder": "Add a caption",
   "chatCaptionSlash": "A caption cannot start with a slash.",
@@ -70,9 +78,15 @@
   "@chatDirectMessage": {
     "description": "Under the name of a direct message chat with one person."
   },
+  "chatDownloadFileFailed": "Could not download {name}. Check your connection and try again.",
   "chatDownloadPhotoStatus": "Could not download the photo (HTTP {status}).",
   "chatDownloadPhotoUnreachable": "Could not download the photo. Check your connection and try again.",
+  "chatDropFile": "Drop a photo or an MP3 here",
   "chatDropPhoto": "Drop photo here",
+  "chatFiles": "Photos and MP3 files",
+  "@chatFiles": {
+    "description": "The name of the file types in the dialog that chooses a file to send."
+  },
   "chatImageFormat": "Unsupported image format.",
   "chatInfo": "Chat info",
   "@chatInfo": {
@@ -143,10 +157,10 @@
   "chatNoMessages": "No messages yet",
   "chatNone": "No chats yet",
   "chatOnline": "online",
-  "chatOnlyPhotos": "Only photos can be sent.",
   "@chatOnline": {
     "description": "The status of a person who uses Slipmat now."
   },
+  "chatOnlyPhotosAndMP3": "Only photos and MP3 files can be sent.",
   "chatOpenDirectFailed": "Could not open direct messages. {error}",
   "chatPhoto": "Photo",
   "chatPhotoFiles": "Photos",
@@ -206,7 +220,12 @@
   "@chatPreviewWebsite": {
     "description": "The name of an artist's own website among links to music services."
   },
+  "chatProcessing": "Processing…",
+  "@chatProcessing": {
+    "description": "Slipmat has the whole MP3 and stores it."
+  },
   "chatReconnecting": "Reconnecting…",
+  "chatRemoveMP3": "Remove MP3",
   "chatRemovePhoto": "Remove photo",
   "chatReport": "Report",
   "@chatReport": {
@@ -221,6 +240,11 @@
   "@chatRetry": {
     "description": "Sends a message again after it failed."
   },
+  "chatSaveFileAs": "Save As…",
+  "@chatSaveFileAs": {
+    "description": "The menu item that saves the MP3 of a message."
+  },
+  "chatSaveFileFailed": "Could not save {name}. {error}",
   "chatSaveImageAs": "Save Image As…",
   "chatSavePhotoFailed": "Could not save the photo. {error}",
   "chatBack": "Back",
@@ -245,6 +269,7 @@
     "description": "The name of a person whose name the app does not know."
   },
   "chatUnpin": "Unpin",
+  "chatUploading": "Uploading… {percent}%",
   "chatViewPhoto": "View photo",
   "apiBadResponse": "Could not read the response from Slipmat.",
   "apiSessionExpired": "Your session has expired. Sign in again.",

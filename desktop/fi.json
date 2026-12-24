@@ -53,7 +53,6 @@
     "commonCopied": "Kopioitu",
     "commonSending": "Lähetetään…",
     "commonTryAgain": "Yritä uudelleen",
-    "chatAttachPhoto": "Liitä kuva",
     "chatBlock": "Estä",
     "@chatBlock": {
         "description": "The button that blocks a person: the user no longer sees their messages."
@@ -133,7 +132,6 @@
         "description": "What screen readers say about the icon of a muted chat."
     },
     "chatNoMessages": "Ei vielä viestejä",
-    "chatOnlyPhotos": "Vain kuvia voi lähettää.",
     "chatPhoto": "Kuva",
     "chatPhotoFiles": "Kuvat",
     "@chatPhotoFiles": {

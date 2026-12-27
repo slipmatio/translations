@@ -948,5 +948,9 @@
     "The MP3 must not exceed {{size}} MB.": "The MP3 must not exceed {{size}} MB.",
     "Only photos and MP3 files can be uploaded.": "Only photos and MP3 files can be uploaded.",
     "Photo or MP3": "Photo or MP3",
-    "Drop a file here or click to browse": "Drop a file here or click to browse"
+    "Drop a file here or click to browse": "Drop a file here or click to browse",
+    "Sync requests to Spotify": "Sync requests to Spotify",
+    "Add new Spotify requests to the Slipmat Requests playlist. Each track appears once across all events.": "Add new Spotify requests to the Slipmat Requests playlist. Each track appears once across all events.",
+    "Request settings saved": "Request settings saved",
+    "Could not save request settings.": "Could not save request settings."
 }

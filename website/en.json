@@ -952,5 +952,6 @@
     "Sync requests to Spotify": "Sync requests to Spotify",
     "Add new Spotify requests to the Slipmat Requests playlist. Each track appears once across all events.": "Add new Spotify requests to the Slipmat Requests playlist. Each track appears once across all events.",
     "Request settings saved": "Request settings saved",
-    "Could not save request settings.": "Could not save request settings."
+    "Could not save request settings.": "Could not save request settings.",
+    "Migrate your Slipmat v2 account for free": "Migrate your Slipmat v2 account for free"
 }

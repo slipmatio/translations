@@ -40,7 +40,7 @@
   "@chatAudioPosition": {
     "description": "What screen readers say about the bar that seeks in an MP3."
   },
-  "chatAudioTooBig": "An MP3 can be up to 20 MB.",
+  "chatAudioTooBig": "An audio file can be up to 20 MB.",
   "chatBlock": "Block",
   "@chatBlock": {
     "description": "The button that blocks a person: the user no longer sees their messages."
@@ -225,7 +225,7 @@
     "description": "Slipmat has the whole MP3 and stores it."
   },
   "chatReconnecting": "Reconnecting…",
-  "chatRemoveMP3": "Remove MP3",
+  "chatRemoveFile": "Remove file",
   "chatRemovePhoto": "Remove photo",
   "chatReport": "Report",
   "@chatReport": {
@@ -271,6 +271,115 @@
   "chatUnpin": "Unpin",
   "chatUploading": "Uploading… {percent}%",
   "chatViewPhoto": "View photo",
+  "chatReact": "React",
+  "@chatReact": {
+    "description": "The button next to a message that opens the emoji reactions."
+  },
+  "chatReply": "Reply",
+  "@chatReply": {
+    "description": "The menu item that answers one message with a quote of it."
+  },
+  "chatReplyDeleted": "Deleted message",
+  "@chatReplyDeleted": {
+    "description": "In place of the quote, when the original of a reply is deleted."
+  },
+  "chatReplyHidden": "Hidden message",
+  "@chatReplyHidden": {
+    "description": "In place of the quote, when the user ignores the sender of the original."
+  },
+  "chatCancelReply": "Cancel reply",
+  "chatTooManyFiles": "{count, plural, one {You can send up to # file at a time.} other {You can send up to # files at a time.}}",
+  "chatRecordVoice": "Record a voice message",
+  "chatVoiceMessage": "Voice message",
+  "chatCommands": "Commands",
+  "@chatCommands": {
+    "description": "What screen readers say about the list of slash commands."
+  },
+  "chatPostCode": "Code",
+  "@chatPostCode": {
+    "description": "The name of a piece of code that a person shared, when its language is unknown."
+  },
+  "chatPostDocument": "Document",
+  "@chatPostDocument": {
+    "description": "The name of a longer text that a person shared, when it has no title."
+  },
+  "chatPostLines": "{count, plural, one {# line} other {# lines}}",
+  "chatMusicAlwaysQuestion": "Use {service} for music links?",
+  "chatMusicAlways": "Always",
+  "@chatMusicAlways": {
+    "description": "The button that opens all music links in the chosen service from now on."
+  },
+  "chatMusicOnce": "Just Once",
+  "@chatMusicOnce": {
+    "description": "The button that opens only this music link in the chosen service."
+  },
+  "chatInfoCreated": "Created",
+  "@chatInfoCreated": {
+    "description": "The label of the date when a channel was made."
+  },
+  "chatInfoRecentPhotos": "Recent photos",
+  "chatAlertsAll": "All messages",
+  "@chatAlertsAll": {
+    "description": "A choice for the notifications of a channel."
+  },
+  "chatAlertsMentions": "Mentions only",
+  "@chatAlertsMentions": {
+    "description": "A choice for the notifications of a channel."
+  },
+  "chatNew": "New chat",
+  "chatNewSearch": "Search friends and channels",
+  "chatNewChannels": "Channels",
+  "chatFindFriends": "Find friends on Slipmat",
+  "chatChannelName": "A channel name has only letters, numbers and hyphens.",
+  "chatChannelIsEvent": "This is the chat of an event. Join it on the event page.",
+  "profileBirthday": "Birthday",
+  "profileLinks": "Links",
+  "profileFriendRequest": "Wants to be your friend",
+  "profileDecline": "Decline",
+  "profileAccept": "Accept",
+  "profileAddFriend": "Add Friend",
+  "profileRequested": "Request sent",
+  "@profileRequested": {
+    "description": "In place of the Add Friend button, when the other person has not answered yet."
+  },
+  "profileFriends": "Friends",
+  "profileUnfriendQuestion": "Remove {name} from your friends?",
+  "profileUnfriend": "Remove",
+  "@profileUnfriend": {
+    "description": "The button that removes a person from the user's friends."
+  },
+  "profileSharedChannels": "{count, plural, one {# shared channel} other {# shared channels}}",
+  "profileSharedFriends": "{count, plural, one {# friend in common} other {# friends in common}}",
+  "profileShowAll": "Show all",
+  "commandUsage": "Usage: {command}",
+  "commandMe": "Say what you are doing",
+  "commandMsg": "Write to a person directly",
+  "commandWhois": "Show the profile of a person",
+  "commandUsers": "Show who is here",
+  "commandJoin": "Join a channel",
+  "commandUpload": "Add photos to your message",
+  "commandUndo": "Delete your last message",
+  "commandNothingToUndo": "You have no message to delete here.",
+  "commandIgnore": "Hide a person’s messages, only for you",
+  "commandIgnored": "You no longer see messages from {name}.",
+  "commandUnignore": "Show a person’s messages again",
+  "commandUnignored": "You see messages from {name} again.",
+  "commandTopic": "Change the topic of the channel",
+  "commandKick": "Remove a person from the channel",
+  "commandBan": "Remove a person and keep them out",
+  "commandUnban": "Let a banned person come back",
+  "commandMute": "Silence a person, for everyone",
+  "commandUnmute": "Let a muted person write again",
+  "commandOp": "Make a person an admin",
+  "commandDeop": "Take the admin rights from a person",
+  "commandPart": "Leave the channel",
+  "commandBug": "Report a bug in Slipmat",
+  "commandFeedback": "Tell us what you think of Slipmat",
+  "commandHelp": "Show all commands",
+  "voiceFinish": "Finish recording",
+  "voiceNotAllowed": "Slipmat cannot use the microphone. Allow it in the system settings.",
+  "voiceNoMicrophone": "The microphone is not available. Try again.",
+  "voiceTooShort": "That was too short. Try again.",
   "apiBadResponse": "Could not read the response from Slipmat.",
   "apiSessionExpired": "Your session has expired. Sign in again.",
   "apiStatus": "Slipmat returned HTTP {status}. Try again.",
@@ -347,6 +456,30 @@
     "description": "When the next event of a channel's artist starts, as \"today 20:00\" or \"in 3 days\"."
   },
   "eventsUpcomingRange":"{days, plural, one {Next # day  ·  Local time} other {Next # days  ·  Local time}}",
+  "eventsCancelled": "This event was cancelled",
+  "eventsOver": "This event is over",
+  "eventsMoved": "This event has moved",
+  "eventsMovedFrom": "It was planned for {time}.",
+  "eventsStartsIn": "Starts in {time}",
+  "@eventsStartsIn": {
+    "description": "The countdown to an event. time is as \"12:05\" or \"3 h 05 min\"."
+  },
+  "eventsStartingSoon": "Starting soon",
+  "eventsPartOfShow": "Part of the show",
+  "@eventsPartOfShow": {
+    "description": "Above the name of the series that an event belongs to."
+  },
+  "eventsGetTicket": "Get a ticket on the website",
+  "eventsRsvpForRequests": "RSVP to request songs",
+  "eventsRsvpForShoutouts": "RSVP to send a shout-out",
+  "eventsFollow": "Follow",
+  "eventsFollowing": "Following",
+  "eventsFollowArtist": "Follow {name}",
+  "eventsUnfollowArtist": "Unfollow {name}",
+  "eventsFollowFailed": "Could not save the change. {error}",
+  "eventsFans": "{count, plural, one {# fan} other {# fans}}",
+  "eventsShare": "Share",
+  "eventsInfoFailed": "Could not load the description. {error}",
   "linkBrowserFailed":"Could not open your browser.",
   "linkCopy": "Copy Link",
   "linkOpen": "Open Link",
@@ -476,6 +609,53 @@
     "description": "Who made a request, when the user made it."
   },
   "requestsYourShoutouts": "Your shout-outs",
+  "requestsRecord": "Record a shout-out",
+  "requestsRecording": "Recorded shout-out",
+  "@requestsRecording": {
+    "description": "The recording that the user is about to send to the artist."
+  },
+  "requestsRemoveRecording": "Remove recording",
+  "requestsMostWanted": "Most wanted now",
+  "@requestsMostWanted": {
+    "description": "The heading of the songs that most listeners want the artist to play."
+  },
+  "requestsAllGenres": "All genres",
+  "requestsGenres": "Genres",
+  "genreHouse": "House",
+  "genreTechno": "Techno",
+  "genreTrance": "Trance",
+  "genreDrumAndBass": "Drum & Bass",
+  "genreBreaks": "Breaks",
+  "genreDisco": "Disco",
+  "genreEurodance": "Eurodance",
+  "genreElectronic": "Electronic",
+  "genreChill": "Chill & Ambient",
+  "genrePop": "Pop",
+  "genreRock": "Rock",
+  "genreIndie": "Indie & Alternative",
+  "genreNewWave": "New Wave & Synth",
+  "genrePunk": "Punk",
+  "genreMetal": "Metal",
+  "genreHipHop": "Hip-Hop",
+  "genreSoul": "R&B & Soul",
+  "genreFunk": "Funk",
+  "genreJazz": "Jazz",
+  "genreBlues": "Blues",
+  "genreReggae": "Reggae",
+  "genreLatin": "Latin",
+  "genreFolk": "Folk & Acoustic",
+  "genreCountry": "Country",
+  "genreClassical": "Classical",
+  "genreSoundtrack": "Soundtrack",
+  "genreFinnish": "Finnish",
+  "reportBug": "Report a bug",
+  "reportFeedback": "Send feedback",
+  "reportBugPlaceholder": "What did you do, and what went wrong?",
+  "reportFeedbackPlaceholder": "What do you like, and what can we do better?",
+  "reportAddScreenshots": "Add screenshots",
+  "reportSend": "Send",
+  "reportSent": "Thank you! We answer in your inbox on the website.",
+  "reportTooManyScreenshots": "{count, plural, one {You can add up to # screenshot.} other {You can add up to # screenshots.}}",
   "settingsBlockedUsers":"Blocked Users",
   "settingsChat": "Chat",
   "@settingsChat": {
@@ -485,6 +665,24 @@
   "settingsDirectMessageSounds":"Direct message sounds",
   "settingsMentionSounds": "Mention sounds",
   "settingsNoBlockedUsers": "No blocked users",
+  "settingsMusicLinks": "Open music links in",
+  "settingsMusicAsk": "Ask each time",
+  "settingsNotifyAbout": "Notify Me About",
+  "@settingsNotifyAbout": {
+    "description": "The heading of the switches for what Slipmat notifies the user about, on all their devices."
+  },
+  "settingsNotifyDirectMessages": "Direct messages",
+  "settingsNotifyMentions": "Mentions",
+  "settingsNotifyNewEvents": "New events",
+  "settingsNotifyEventsStarting": "Events starting",
+  "settingsNotifySlipmat": "Messages from Slipmat",
+  "settingsNotifyRecordings": "Finished recordings",
+  "settingsNotifySaveFailed": "Could not save the notification settings. {error}",
+  "settingsWebsite": "On the Website",
+  "settingsFriends": "Friends",
+  "settingsAccount": "Account",
+  "settingsSupport": "Support Slipmat",
+  "settingsHelp": "Help",
   "settingsNotifications": "Notifications",
   "@settingsNotifications": {
     "description": "The heading of the notification settings."
